@@ -18,8 +18,12 @@ Browser-based visual vocabulary matching games using **180 real-world stock phot
 - **180 real photographs** across 7 everyday categories (Animals, Food & Drinks, Transport & Street, People & Family, Places & Nature, Everyday Objects, Clothing & Daily).
 - **Direct concept wiring:** Match photos directly to spoken words and romanized spellings—English + memory hooks appear only if you miss a card.
 - **Native speech audio:** Uses built-in browser `speechSynthesis` (`zh-CN`, `th-TH`, `el-GR`, `es-MX`, `fr-FR`, `ru-RU`, `ja-JP`, `de-DE`, `ar-SA`), with optional native script / pronunciation guide toggle in Settings.
-- **Mobile & offline friendly:** Single self-contained HTML per language (~4.5 MB with all 180 WebP photos embedded). On iPhone/iPad, open in Safari and tap **Share → Add to Home Screen**.
+- **Mobile & offline friendly:** Each language file embeds its 180 WebP photos and game logic. Keep the `ui/` folder alongside the language folders for the illustrated interface. A language file copied alone retains the original built-in styles. On iPhone/iPad, open in Safari and tap **Share → Add to Home Screen**.
+
+## Interface
+Open `index.html` from an extracted copy or serve the repository as static files. No build step is required. The language grid uses `ui/hub.css`. All nine games share `ui/base.css`, `ui/game.css` and `ui/game.js`. The mobile shift picker uses the existing game buttons for its labels, saved scores and selections. Keep the shell list in `sw.js` in sync with new offline assets.
 
 ## Licenses
 - Game code: [MIT License](LICENSE)
 - Photography attributions & open licenses: [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)
+- Locally hosted typefaces under the SIL Open Font License: [DM Sans](ui/fonts/dm-sans-LICENSE.txt) and [Fraunces](ui/fonts/fraunces-LICENSE.txt)

@@ -1,0 +1,112 @@
+.wrap {
+  max-width: 1120px;
+  margin: auto;
+  padding: max(38px, env(safe-area-inset-top)) max(28px, env(safe-area-inset-right)) max(32px, env(safe-area-inset-bottom)) max(28px, env(safe-area-inset-left));
+}
+header { text-align: center; margin-bottom: 28px }
+h1 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: .22em;
+  font-size: clamp(2.5rem, 5.8vw, 4.5rem);
+  font-weight: 780;
+  letter-spacing: -.06em;
+}
+h1 img { width: 1.25em; height: auto }
+header p { font-size: 1.125rem; margin-top: 9px; text-wrap: balance; color: var(--muted) }
+.guide, #help { display: flex; align-items: center }
+.guide { justify-content: space-between; margin-bottom: 11px }
+.guide h2 { font: 760 1.25rem var(--font); letter-spacing: -.03em }
+#help {
+  gap: 7px;
+  border: 0;
+  background: none;
+  padding: 0;
+  min-height: 44px;
+  font-size: .94rem;
+  font-weight: 700;
+  color: var(--accent);
+}
+#help:hover { text-decoration: underline; text-underline-offset: .2em }
+.grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 22px }
+.language {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  overflow: hidden;
+  border-radius: 16px;
+  border: 1px solid #192f3a24;
+  background: var(--paper);
+  box-shadow: var(--shadow);
+  text-decoration: none;
+  transition: transform .18s ease, box-shadow .18s ease;
+}
+.language img {
+  grid-column: 1/-1;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+.language div { padding: 16px 0 17px 19px }
+.language h2 { font-size: clamp(1.29rem, 2.2vw, 1.68rem) }
+.language p { font-size: .96rem; color: var(--muted); margin-top: 4px }
+.language svg {
+  width: 39px;
+  padding: 9px;
+  margin: 0 18px 0 6px;
+  border-radius: 50%;
+  color: var(--accent);
+  background: #fae9dc;
+  transition: background .18s, color .18s;
+}
+@media (hover:hover) {
+  .language:hover { transform: translateY(-4px); box-shadow: 0 7px 17px #44350b1f }
+  .language:hover svg { background: var(--accent); color: white }
+}
+.language:active { transform: scale(.985) }
+footer { text-align: center; margin-top: 32px; color: var(--muted); font-size: .92rem }
+footer p:first-child { font-weight: 700; margin-bottom: 5px }
+dialog {
+  color: var(--ink);
+  border: 0;
+  background: var(--paper);
+  border-radius: 18px;
+  width: min(92vw, 480px);
+  max-height: 90dvh;
+  padding: clamp(20px, 5vw, 32px);
+}
+dialog::backdrop { background: #132835ae }
+ol { padding-left: 1.35em }
+li { padding-left: 5px; margin: 10px 0 }
+li::marker { font-weight: 800; color: var(--accent) }
+dialog p { margin: 12px 0; color: var(--muted); font-size: .92rem }
+dialog button { width: 100%; background: var(--ink); color: white; font-weight: 700; padding: 12px; margin-top: 6px }
+@media (max-width: 935px) {
+  .grid { gap: 16px; grid-template-columns: repeat(2,minmax(0,1fr)) }
+  .language h2 { font-size: 1.5rem }
+}
+@media (max-width: 660px) {
+  .wrap { padding: max(24px, env(safe-area-inset-top)) max(15px, env(safe-area-inset-right)) max(24px, env(safe-area-inset-bottom)) max(15px, env(safe-area-inset-left)) }
+  header { margin-bottom: 16px }
+  h1 { font-size: clamp(2rem, 10.2vw, 3rem) }
+  header p { font-size: 1rem; margin: 10px auto 0; max-width: 36ch }
+  .guide { margin-bottom: 6px }
+  .guide h2 { font-size: 1.08rem }
+  #help { font-size: .875rem; gap: 5px }
+  .grid { grid-template-columns: 1fr; gap: 12px }
+  .language { grid-template-columns: 29% 1fr auto; border-radius: 13px }
+  .language img { grid-column: 1; height: 100%; min-height: 88px; width: 100% }
+  .language img[src$="greek.webp"] { object-position: 76% }
+  .language img[src$="mandarin.webp"] { object-position: 30% }
+  .language img[src$="spanish.webp"] { object-position: 66% }
+  .language div { padding: 12px 0 12px clamp(9px,3vw,16px) }
+  .language h2 { font-size: clamp(1.1rem, 5.35vw, 1.45rem) }
+  .language p { font-size: .865rem; line-height: 1.32 }
+  .language svg { margin: 0 10px 0 4px; width: 31px; padding: 6px }
+  footer { font-size: .84rem }
+}
+@media (max-width: 360px) {
+  .language svg { width: 19px; padding: 0; background: transparent }
+  .guide h2 { font-size: 1rem }
+}

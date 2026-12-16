@@ -4,240 +4,106 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="theme-color" content="#1a1433">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="theme-color" content="#f8f4e9">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icon.png">
 <link rel="icon" type="image/png" href="icon.png">
 <title>Photo Market — Learn Words with 180 Real Photos</title>
-<style>
-  :root {
-    color-scheme: dark;
-    --bg: #130e26;
-    --card: #21193b;
-    --line: #3a2e63;
-    --ink: #f8f5ff;
-    --muted: #bcb2d6;
-    --gold: #ffc63d;
-    --pink: #ff85c0;
-    --teal: #38d9c0;
-    --sky: #60a5fa;
-    --coral: #fb923c;
-    --violet: #c084fc;
-    --crimson: #f87171;
-    --sakura: #fda4af;
-    --amber: #facc15;
-    --emerald: #34d399;
-  }
-  * { box-sizing: border-box; }
-  body {
-    margin: 0;
-    min-height: 100dvh;
-    background: radial-gradient(circle at top, #24194a 0%, var(--bg) 65%);
-    color: var(--ink);
-    font: 16px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif;
-    padding: 32px 18px 48px;
-  }
-  .wrap { max-width: 920px; margin: 0 auto; }
-  header { text-align: center; margin-bottom: 28px; }
-  .badge {
-    display: inline-block;
-    padding: 4px 12px;
-    border-radius: 999px;
-    background: rgba(255, 198, 61, 0.14);
-    border: 1px solid rgba(255, 198, 61, 0.4);
-    color: var(--gold);
-    font-size: 13px;
-    font-weight: 700;
-    letter-spacing: 0.03em;
-    margin-bottom: 10px;
-  }
-  h1 {
-    margin: 0 0 8px;
-    font-size: clamp(32px, 7vw, 50px);
-    line-height: 1.05;
-    color: var(--gold);
-    letter-spacing: -0.02em;
-  }
-  header p {
-    margin: 0 auto;
-    max-width: 54ch;
-    color: var(--muted);
-    font-size: 16px;
-  }
-  .grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
-    gap: 16px;
-    margin-top: 24px;
-  }
-  .card {
-    background: var(--card);
-    border: 2px solid var(--line);
-    border-radius: 20px;
-    padding: 20px;
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-    text-decoration: none;
-    color: inherit;
-    transition: transform 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
-  }
-  .card:hover, .card:focus-visible {
-    transform: translateY(-3px);
-    border-color: var(--gold);
-    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
-    outline: none;
-  }
-  .top { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
-  .pill {
-    font-size: 12px;
-    font-weight: 800;
-    text-transform: uppercase;
-    letter-spacing: 0.06em;
-    padding: 4px 10px;
-    border-radius: 999px;
-  }
-  .pill.zh { background: rgba(255, 133, 192, 0.16); color: var(--pink); }
-  .pill.th { background: rgba(56, 217, 192, 0.16); color: var(--teal); }
-  .pill.el { background: rgba(96, 165, 250, 0.16); color: var(--sky); }
-  .pill.es { background: rgba(251, 146, 60, 0.16); color: var(--coral); }
-  .pill.fr { background: rgba(192, 132, 252, 0.16); color: var(--violet); }
-  .pill.ru { background: rgba(248, 113, 113, 0.16); color: var(--crimson); }
-  .pill.ja { background: rgba(253, 164, 175, 0.16); color: var(--sakura); }
-  .pill.de { background: rgba(250, 204, 21, 0.16); color: var(--amber); }
-  .pill.ar { background: rgba(52, 211, 153, 0.16); color: var(--emerald); }
-  .sample { font-size: 14px; color: var(--muted); font-weight: 600; }
-  h2 { margin: 2px 0 0; font-size: 24px; line-height: 1.15; }
-  .desc { margin: 0; color: var(--muted); font-size: 14.5px; flex: 1; }
-  .cta {
-    margin-top: 8px;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    min-height: 44px;
-    border-radius: 12px;
-    background: var(--gold);
-    color: #211706;
-    font-weight: 800;
-    font-size: 15px;
-  }
-  footer {
-    margin-top: 32px;
-    text-align: center;
-    color: var(--muted);
-    font-size: 13.5px;
-    line-height: 1.6;
-  }
-  footer strong { color: var(--ink); }
-</style>
+<link rel="icon" href="ui/camera.svg" type="image/svg+xml">
+<link rel="stylesheet" href="ui/base.css">
+<link rel="stylesheet" href="ui/hub.css">
 </head>
 <body>
+<svg width="0" height="0" aria-hidden="true" style="position:absolute">
+  <path id="arrow" d="M4 12h16m-7-7 7 7-7 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</svg>
 <div class="wrap">
   <header>
-    <span class="badge">180 Real Photos · Zero Script Required</span>
-    <h1>Photo Market</h1>
-    <p>Match real-world photographs directly to spoken words and phonetic spellings across 7 everyday categories—no English translation middleman, no install required.</p>
+    <h1><img src="ui/camera.svg" alt="" width="92" height="80">Photo Market</h1>
+    <p>Learn a language by matching real photos to spoken words.</p>
   </header>
-
-  <main class="grid">
-    <a class="card" href="mandarin/">
-      <div class="top">
-        <span class="pill zh">Mandarin</span>
-        <span class="sample">māo · fēijī · qìchē</span>
-      </div>
-      <h2>Mandarin Snap</h2>
-      <p class="desc">180 everyday Mandarin nouns with tone-colored Pinyin and native <code>zh-CN</code> speech audio. Characters hidden by default (optional toggle in Settings).</p>
-      <span class="cta">Play Mandarin Snap →</span>
+  <main>
+    <div class="guide">
+      <h2>Choose a language</h2>
+      <button type="button" aria-haspopup="dialog" id="help">
+        <svg aria-hidden="true" width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6">
+          <circle cx="10" cy="10" r="8.5"/><path d="M7.6 7.5a2.4 2.4 0 1 1 3.8 2c-1.4.9-1.4 1.2-1.4 2.2M10 14v.1" stroke-linecap="round"/>
+        </svg>
+        How to play
+      </button>
+    </div>
+    <div class="grid">
+    <a class="language" href="mandarin/" aria-label="Play Mandarin Snap">
+      <img src="ui/prints/mandarin.webp" width="655" height="258" alt="">
+      <div><h2>Mandarin Snap</h2><p>māo · fēijī · qìchē</p></div>
+      <svg aria-hidden="true" viewBox="0 0 24 24"><use href="#arrow"/></svg>
     </a>
-
-    <a class="card" href="thai/">
-      <div class="top">
-        <span class="pill th">Thai</span>
-        <span class="sample">maeo · naam · khao</span>
-      </div>
-      <h2>Thai Snap</h2>
-      <p class="desc">180 everyday conversational Thai nouns with clean phonetic spellings, Thailand starter pack, and native <code>th-TH</code> speech audio.</p>
-      <span class="cta">Play Thai Snap →</span>
+    <a class="language" href="thai/" aria-label="Play Thai Snap">
+      <img src="ui/prints/thai.webp" width="655" height="258" alt="">
+      <div><h2>Thai Snap</h2><p>maeo · naam · khao</p></div>
+      <svg aria-hidden="true" viewBox="0 0 24 24"><use href="#arrow"/></svg>
     </a>
-
-    <a class="card" href="greek/">
-      <div class="top">
-        <span class="pill el">Greek</span>
-        <span class="sample">gáta · neró · paralía</span>
-      </div>
-      <h2>Greek Snap</h2>
-      <p class="desc">180 everyday Modern Greek nouns with stress-marked phonetic spellings, Greece starter pack, and native <code>el-GR</code> speech audio.</p>
-      <span class="cta">Play Greek Snap →</span>
+    <a class="language" href="greek/" aria-label="Play Greek Snap">
+      <img src="ui/prints/greek.webp" width="655" height="258" alt="">
+      <div><h2>Greek Snap</h2><p>gáta · neró · paralía</p></div>
+      <svg aria-hidden="true" viewBox="0 0 24 24"><use href="#arrow"/></svg>
     </a>
-
-    <a class="card" href="spanish/">
-      <div class="top">
-        <span class="pill es">Spanish</span>
-        <span class="sample">el gato · la playa · el café</span>
-      </div>
-      <h2>Spanish Snap</h2>
-      <p class="desc">180 everyday Spanish nouns with <code>el</code>/<code>la</code> articles, optional pronunciation guide, and native <code>es-MX</code> speech audio.</p>
-      <span class="cta">Play Spanish Snap →</span>
+    <a class="language" href="spanish/" aria-label="Play Spanish Snap">
+      <img src="ui/prints/spanish.webp" width="655" height="258" alt="">
+      <div><h2>Spanish Snap</h2><p>el gato · la playa · el café</p></div>
+      <svg aria-hidden="true" viewBox="0 0 24 24"><use href="#arrow"/></svg>
     </a>
-
-    <a class="card" href="french/">
-      <div class="top">
-        <span class="pill fr">French</span>
-        <span class="sample">le chat · l'eau · la plage</span>
-      </div>
-      <h2>French Snap</h2>
-      <p class="desc">180 everyday French nouns with <code>le</code>/<code>la</code>/<code>l'</code> articles, optional pronunciation guide, and native <code>fr-FR</code> speech audio.</p>
-      <span class="cta">Play French Snap →</span>
+    <a class="language" href="french/" aria-label="Play French Snap">
+      <img src="ui/prints/french.webp" width="655" height="258" alt="">
+      <div><h2>French Snap</h2><p>le chat · l'eau · la plage</p></div>
+      <svg aria-hidden="true" viewBox="0 0 24 24"><use href="#arrow"/></svg>
     </a>
-
-    <a class="card" href="russian/">
-      <div class="top">
-        <span class="pill ru">Russian</span>
-        <span class="sample">kóshka · vodá · plyázh</span>
-      </div>
-      <h2>Russian Snap</h2>
-      <p class="desc">180 everyday Russian nouns with stress-marked phonetic spellings and native <code>ru-RU</code> speech audio. Cyrillic hidden by default (toggle in Settings).</p>
-      <span class="cta">Play Russian Snap →</span>
+    <a class="language" href="russian/" aria-label="Play Russian Snap">
+      <img src="ui/prints/russian.webp" width="655" height="258" alt="">
+      <div><h2>Russian Snap</h2><p>kóshka · vodá · plyázh</p></div>
+      <svg aria-hidden="true" viewBox="0 0 24 24"><use href="#arrow"/></svg>
     </a>
-
-    <a class="card" href="japanese/">
-      <div class="top">
-        <span class="pill ja">Japanese</span>
-        <span class="sample">neko · mizu · densha</span>
-      </div>
-      <h2>Japanese Snap</h2>
-      <p class="desc">180 everyday Japanese nouns with Romaji and native <code>ja-JP</code> speech audio. Kanji/kana hidden by default (optional toggle in Settings).</p>
-      <span class="cta">Play Japanese Snap →</span>
+    <a class="language" href="japanese/" aria-label="Play Japanese Snap">
+      <img src="ui/prints/japanese.webp" width="655" height="258" alt="">
+      <div><h2>Japanese Snap</h2><p>neko · mizu · densha</p></div>
+      <svg aria-hidden="true" viewBox="0 0 24 24"><use href="#arrow"/></svg>
     </a>
-
-    <a class="card" href="german/">
-      <div class="top">
-        <span class="pill de">German</span>
-        <span class="sample">die Katze · das Auto · das Bier</span>
-      </div>
-      <h2>German Snap</h2>
-      <p class="desc">180 everyday German nouns with <code>der</code>/<code>die</code>/<code>das</code> articles, optional pronunciation guide, and native <code>de-DE</code> speech audio.</p>
-      <span class="cta">Play German Snap →</span>
+    <a class="language" href="german/" aria-label="Play German Snap">
+      <img src="ui/prints/german.webp" width="655" height="258" alt="">
+      <div><h2>German Snap</h2><p>die Katze · das Auto · das Bier</p></div>
+      <svg aria-hidden="true" viewBox="0 0 24 24"><use href="#arrow"/></svg>
     </a>
-
-    <a class="card" href="arabic/">
-      <div class="top">
-        <span class="pill ar">Arabic</span>
-        <span class="sample">qitta · qahwa · bahr</span>
-      </div>
-      <h2>Arabic Snap</h2>
-      <p class="desc">180 everyday Arabic nouns with clean phonetic spellings and native <code>ar-SA</code> speech audio. Arabic script hidden by default (toggle in Settings).</p>
-      <span class="cta">Play Arabic Snap →</span>
+    <a class="language" href="arabic/" aria-label="Play Arabic Snap">
+      <img src="ui/prints/arabic.webp" width="655" height="258" alt="">
+      <div><h2>Arabic Snap</h2><p>qitta · qahwa · bahr</p></div>
+      <svg aria-hidden="true" viewBox="0 0 24 24"><use href="#arrow"/></svg>
     </a>
+    </div>
   </main>
-
   <footer>
-    <p><strong>Playing on iPhone or iPad?</strong> Open your language in Safari, tap <strong>Share (↑) → Add to Home Screen</strong>, and play anytime—even offline.</p>
-    <p id="cache-note">Works on desktop (keys <code>1–6</code> + <code>Space</code>) and mobile touchscreens. Progress saves locally on your device.</p>
+    <p>180 real photos &nbsp;·&nbsp; 7 everyday categories &nbsp;·&nbsp; 9 languages</p>
+    <p>Progress saves on this device. No installation required.</p>
   </footer>
 </div>
+<dialog aria-labelledby="instructions">
+  <h2 id="instructions" tabindex="-1" autofocus>How to play</h2>
+  <ol>
+    <li>Choose a language and a shift. Start with the Starter Pack or pick a category.</li>
+    <li>Open the stall. Listen to each customer and tap the matching photo. In photo rounds, choose the matching word instead.</li>
+    <li>Tap the audio button to listen again. If you miss, review the word and try again.</li>
+    <li>Serve your customers before you run out of film.</li>
+  </ol>
+  <p>Phonetic spellings let you start without learning a new script. Voice availability depends on your device.</p>
+  <p>Use <kbd>1–6</kbd> to pick, <kbd>Space</kbd> to listen again and <kbd>Esc</kbd> to pause.</p>
+  <p>On iPhone or iPad, open a language in Safari and tap <strong>Share → Add to Home Screen</strong>.</p>
+  <form method="dialog"><button>Got it</button></form>
+</dialog>
 <script>
+document.querySelector('#help').addEventListener('click', () => document.querySelector('dialog').showModal());
+if (location.protocol === 'file:') {
+  for (const card of document.querySelectorAll('.language')) card.href += 'index.html';
+}
 if ('serviceWorker' in navigator && location.protocol === 'https:') {
   navigator.serviceWorker.register('./sw.js').catch(() => {});
 }
