@@ -1,7 +1,7 @@
 {
   "name": "Photo Market",
   "short_name": "Photo Market",
-  "description": "Learn 10 languages (Mandarin, Thai, Greek, Spanish, French, Russian, Japanese, German, Arabic, Hawaiian) with 180 real-world photos and native speech audio.",
+  "description": "Learn 12 languages (Mandarin, Thai, Greek, Spanish, French, Russian, Japanese, German, Arabic, Hawaiian, Vietnamese, Portuguese) with 180 real-world photos.",
   "start_url": "./",
   "display": "standalone",
   "background_color": "#f8f4e9",
