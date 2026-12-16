@@ -1,4 +1,4 @@
-const CACHE = 'photo-market-v2';
+const CACHE = 'photo-market-v3';
 const SHELL = ['./', './index.html', './manifest.webmanifest', './icon.png'];
 
 self.addEventListener('install', (event) => {

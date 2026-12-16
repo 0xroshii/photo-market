@@ -1,7 +1,7 @@
 {
   "name": "Photo Market",
   "short_name": "Photo Market",
-  "description": "Learn Mandarin, Thai, Greek, and Spanish vocabulary with 180 real-world photos and native speech audio.",
+  "description": "Learn Mandarin, Thai, Greek, Spanish, French, and Russian vocabulary with 180 real-world photos and native speech audio.",
   "start_url": "./",
   "display": "standalone",
   "background_color": "#130e26",
