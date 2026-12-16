@@ -31,4 +31,4 @@ Audio code lives in `scripts/audio.js`. After changing it, run `node scripts/syn
 ## Licenses
 - Game code: [MIT License](LICENSE)
 - Photography attributions & open licenses: [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)
-- Locally hosted typefaces under the SIL Open Font License: [DM Sans](ui/fonts/dm-sans-LICENSE.txt) and [Fraunces](ui/fonts/fraunces-LICENSE.txt)
+- Locally hosted typefaces under the SIL Open Font License: [DM Sans](ui/fonts/dm-sans-LICENSE.txt), [Fraunces](ui/fonts/fraunces-LICENSE.txt) and [Noto Sans](ui/fonts/noto-sans-LICENSE.txt)

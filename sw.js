@@ -1,10 +1,11 @@
-const CACHE = 'photo-market-v9';
+const CACHE = 'photo-market-v10';
 const languages = ['mandarin', 'thai', 'greek', 'spanish', 'french', 'russian', 'japanese', 'german', 'arabic', 'hawaiian', 'vietnamese', 'portuguese'];
 const SHELL = [
   './', './index.html', './manifest.webmanifest', './icon.png',
   './ui/base.css', './ui/hub.css', './ui/game.css', './ui/game.js', './ui/camera.svg',
   './ui/fonts/dm-sans-latin-wght-normal.woff2', './ui/fonts/dm-sans-latin-ext-wght-normal.woff2',
   './ui/fonts/fraunces-latin-wght-normal.woff2',
+  './ui/fonts/noto-sans-latin-wght-normal.woff2', './ui/fonts/noto-sans-vietnamese-wght-normal.woff2',
   ...languages.map(lang => './ui/prints/' + lang + '.webp')
 ];
 

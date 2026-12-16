@@ -283,6 +283,7 @@ html:not([data-ga-state="playing"]) :is(#hud, #world) { visibility: hidden }
 #word, .py, .bigpy { font-weight: 780; line-height: 1.14; overflow-wrap: anywhere; max-width: 100%; text-wrap: balance }
 #word { font-size: clamp(32px, 5vw, 68px); letter-spacing: -.02em }
 .tone { color: color-mix(in srgb, var(--tc) 55%, #1b1210) }
+:is(#word, .bigpy, .py):lang(vi) { line-height: 1.28 }
 #native, #fixNative, .nv { display: none; color: var(--muted); font-size: 1.3rem; overflow-wrap: anywhere; max-width: 100% }
 .show-native :is(#native, #fixNative, .nv) { display: block }
 #askRow { display: flex; gap: 6px; align-items: center; justify-content: center; flex-wrap: wrap }
@@ -452,7 +453,7 @@ kbd { font-size: .8rem; padding: 2px 6px; border: 1px solid #ffffff6e; border-ra
   .k-pick #prompt { font-size: .78rem }
   #world:has(.k-pick) #cust { width: 15vw }
   #world:has(.k-pick) #patience { bottom: -14px }
-  #cards.k-pick .tag { min-height: 44px }
+  #cards.k-pick .tag { min-height: 44px; padding-block: 2px }
 }
 @media (max-height: 565px) and (min-width: 500px) {
   :root { --hud: calc(50px + env(safe-area-inset-top)) }

@@ -49,8 +49,14 @@ header p { font-size: 1.125rem; margin-top: 9px; text-wrap: balance; color: var(
   object-fit: cover;
 }
 .language div { padding: 16px 0 17px 19px }
+@media (min-width: 661px) {
+  /* Align titles across a row even when one set of samples takes two lines. */
+  .language { grid-template-rows: auto 1fr }
+  .language div { align-self: start }
+}
 .language h2 { font-size: clamp(1.29rem, 2.2vw, 1.68rem) }
-.language p { font-size: .96rem; color: var(--muted); margin-top: 4px }
+.language p { font-size: .96rem; color: var(--muted); margin-top: 4px; text-wrap: balance }
+.language p span { white-space: nowrap }
 .language svg {
   width: 39px;
   padding: 9px;
@@ -65,7 +71,7 @@ header p { font-size: 1.125rem; margin-top: 9px; text-wrap: balance; color: var(
   .language:hover svg { background: var(--accent); color: white }
 }
 .language:active { transform: scale(.985) }
-footer { text-align: center; margin-top: 32px; color: var(--muted); font-size: .92rem }
+footer { text-align: center; text-wrap: balance; margin-top: 32px; color: var(--muted); font-size: .92rem }
 footer p:first-child { font-weight: 700; margin-bottom: 5px }
 dialog {
   color: var(--ink);
@@ -97,14 +103,12 @@ dialog button { width: 100%; background: var(--ink); color: white; font-weight: 
   .grid { grid-template-columns: 1fr; gap: 12px }
   .language { grid-template-columns: 29% 1fr auto; border-radius: 13px }
   .language img { grid-column: 1; height: 100%; min-height: 88px; width: 100% }
-  .language img[src$="greek.webp"] { object-position: 76% }
-  .language img[src$="mandarin.webp"] { object-position: 30% }
-  .language img[src$="spanish.webp"] { object-position: 66% }
   .language div { padding: 12px 0 12px clamp(9px,3vw,16px) }
-  .language h2 { font-size: clamp(1.1rem, 5.35vw, 1.45rem) }
+  .language h2 { font-size: clamp(1.08rem, 5.35vw, 1.45rem); text-wrap: balance }
   .language p { font-size: .865rem; line-height: 1.32 }
   .language svg { margin: 0 10px 0 4px; width: 31px; padding: 6px }
   footer { font-size: .84rem }
+  footer p:first-child { font-size: clamp(.73rem, 3.35vw, .84rem) }
 }
 @media (max-width: 360px) {
   .language svg { width: 19px; padding: 0; background: transparent }
