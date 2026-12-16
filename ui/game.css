@@ -86,6 +86,9 @@ summary { padding: 12px 0 }
 .tog input:checked { background: #137362 }
 .tog input:checked::before { transform: translateX(19px) }
 #voiceNote { margin: 12px 0; font-size: .93rem }
+#testVoice { width: 100% }
+#testVoice:disabled { opacity: .55 }
+#voiceResult:not(:empty) { margin-top: 10px; font-size: .93rem; color: var(--muted) }
 textarea { width: 100%; min-height: 30dvh; padding: 12px; margin-top: 12px; border: 1px solid var(--line); border-radius: 10px; font-size: 1rem }
 .stamp { float: right; transform: rotate(6deg); border: 3px solid; padding: 4px 10px; font-weight: 900; color: var(--accent); border-radius: 5px; letter-spacing: .07em }
 .stamp.won, .mast { color: #146950 }

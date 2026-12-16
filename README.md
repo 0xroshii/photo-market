@@ -23,6 +23,8 @@ Browser-based visual vocabulary matching games using **180 real-world stock phot
 ## Interface
 Open `index.html` from an extracted copy or serve the repository as static files. No build step is required. The language grid uses `ui/hub.css`. All nine games share `ui/base.css`, `ui/game.css` and `ui/game.js`. The mobile shift picker uses the existing game buttons for its labels, saved scores and selections. Keep the shell list in `sw.js` in sync with new offline assets.
 
+Audio code lives in `scripts/audio.js`. After changing it, run `node scripts/sync-audio.cjs` to refresh the embedded copies. Use `node scripts/sync-audio.cjs --check` to verify them.
+
 ## Licenses
 - Game code: [MIT License](LICENSE)
 - Photography attributions & open licenses: [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)
