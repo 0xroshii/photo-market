@@ -10,11 +10,12 @@ Browser-based visual vocabulary matching games using **180 real-world stock phot
 - **Spanish Snap (Everyday Spanish + `es-MX` voice):** https://0xroshii.github.io/photo-market/spanish/
 - **French Snap (Everyday French + `fr-FR` voice):** https://0xroshii.github.io/photo-market/french/
 - **Russian Snap (Romanized Russian + `ru-RU` voice):** https://0xroshii.github.io/photo-market/russian/
+- **Japanese Snap (Romaji + `ja-JP` voice):** https://0xroshii.github.io/photo-market/japanese/
 
 ## Features
 - **180 real photographs** across 7 everyday categories (Animals, Food & Drinks, Transport & Street, People & Family, Places & Nature, Everyday Objects, Clothing & Daily).
 - **Direct concept wiring:** Match photos directly to spoken words and romanized spellings—English + memory hooks appear only if you miss a card.
-- **Native speech audio:** Uses built-in browser `speechSynthesis` (`zh-CN`, `th-TH`, `el-GR`, `es-MX`, `fr-FR`, `ru-RU`), with optional native script / pronunciation guide toggle in Settings.
+- **Native speech audio:** Uses built-in browser `speechSynthesis` (`zh-CN`, `th-TH`, `el-GR`, `es-MX`, `fr-FR`, `ru-RU`, `ja-JP`), with optional native script / pronunciation guide toggle in Settings.
 - **Mobile & offline friendly:** Single self-contained HTML per language (~4.5 MB with all 180 WebP photos embedded). On iPhone/iPad, open in Safari and tap **Share → Add to Home Screen**.
 
 ## Licenses
