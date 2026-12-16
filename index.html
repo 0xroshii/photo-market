@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#1a1433">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="icon" type="image/png" href="icon.png">
+<title>Photo Market — Learn Words with 180 Real Photos</title>
+<style>
+  :root {
+    color-scheme: dark;
+    --bg: #130e26;
+    --card: #21193b;
+    --line: #3a2e63;
+    --ink: #f8f5ff;
+    --muted: #bcb2d6;
+    --gold: #ffc63d;
+    --pink: #ff85c0;
+    --teal: #38d9c0;
+    --sky: #60a5fa;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    min-height: 100dvh;
+    background: radial-gradient(circle at top, #24194a 0%, var(--bg) 65%);
+    color: var(--ink);
+    font: 16px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif;
+    padding: 32px 18px 48px;
+  }
+  .wrap { max-width: 920px; margin: 0 auto; }
+  header { text-align: center; margin-bottom: 28px; }
+  .badge {
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: 999px;
+    background: rgba(255, 198, 61, 0.14);
+    border: 1px solid rgba(255, 198, 61, 0.4);
+    color: var(--gold);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+    margin-bottom: 10px;
+  }
+  h1 {
+    margin: 0 0 8px;
+    font-size: clamp(32px, 7vw, 50px);
+    line-height: 1.05;
+    color: var(--gold);
+    letter-spacing: -0.02em;
+  }
+  header p {
+    margin: 0 auto;
+    max-width: 54ch;
+    color: var(--muted);
+    font-size: 16px;
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+    gap: 16px;
+    margin-top: 24px;
+  }
+  .card {
+    background: var(--card);
+    border: 2px solid var(--line);
+    border-radius: 20px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    text-decoration: none;
+    color: inherit;
+    transition: transform 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+  }
+  .card:hover, .card:focus-visible {
+    transform: translateY(-3px);
+    border-color: var(--gold);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+    outline: none;
+  }
+  .top { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+  .pill {
+    font-size: 12px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    padding: 4px 10px;
+    border-radius: 999px;
+  }
+  .pill.zh { background: rgba(255, 133, 192, 0.16); color: var(--pink); }
+  .pill.th { background: rgba(56, 217, 192, 0.16); color: var(--teal); }
+  .pill.el { background: rgba(96, 165, 250, 0.16); color: var(--sky); }
+  .sample { font-size: 14px; color: var(--muted); font-weight: 600; }
+  h2 { margin: 2px 0 0; font-size: 24px; line-height: 1.15; }
+  .desc { margin: 0; color: var(--muted); font-size: 14.5px; flex: 1; }
+  .cta {
+    margin-top: 8px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    border-radius: 12px;
+    background: var(--gold);
+    color: #211706;
+    font-weight: 800;
+    font-size: 15px;
+  }
+  footer {
+    margin-top: 32px;
+    text-align: center;
+    color: var(--muted);
+    font-size: 13.5px;
+    line-height: 1.6;
+  }
+  footer strong { color: var(--ink); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <span class="badge">180 Real Photos · Zero Script Required</span>
+    <h1>Photo Market</h1>
+    <p>Match real-world photographs directly to spoken words and phonetic spellings across 7 everyday categories—no English translation middleman, no install required.</p>
+  </header>
+
+  <main class="grid">
+    <a class="card" href="mandarin/">
+      <div class="top">
+        <span class="pill zh">Mandarin</span>
+        <span class="sample">māo · fēijī · qìchē</span>
+      </div>
+      <h2>Mandarin Snap</h2>
+      <p class="desc">180 everyday Mandarin nouns with tone-colored Pinyin and native <code>zh-CN</code> speech audio. Characters hidden by default (optional toggle in Settings).</p>
+      <span class="cta">Play Mandarin Snap →</span>
+    </a>
+
+    <a class="card" href="thai/">
+      <div class="top">
+        <span class="pill th">Thai</span>
+        <span class="sample">maeo · naam · khao</span>
+      </div>
+      <h2>Thai Snap</h2>
+      <p class="desc">180 everyday conversational Thai nouns with clean phonetic spellings, Thailand starter pack, and native <code>th-TH</code> speech audio.</p>
+      <span class="cta">Play Thai Snap →</span>
+    </a>
+
+    <a class="card" href="greek/">
+      <div class="top">
+        <span class="pill el">Greek</span>
+        <span class="sample">gáta · neró · paralía</span>
+      </div>
+      <h2>Greek Snap</h2>
+      <p class="desc">180 everyday Modern Greek nouns with stress-marked phonetic spellings, Greece starter pack, and native <code>el-GR</code> speech audio.</p>
+      <span class="cta">Play Greek Snap →</span>
+    </a>
+  </main>
+
+  <footer>
+    <p><strong>Playing on iPhone or iPad?</strong> Open your language in Safari, tap <strong>Share (↑) → Add to Home Screen</strong>, and play anytime—even offline.</p>
+    <p id="cache-note">Works on desktop (keys <code>1–6</code> + <code>Space</code>) and mobile touchscreens. Progress saves locally on your device.</p>
+  </footer>
+</div>
+<script>
+if ('serviceWorker' in navigator && location.protocol === 'https:') {
+  navigator.serviceWorker.register('./sw.js').catch(() => {});
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+# Photo Market
+
+Browser-based visual vocabulary matching games using **180 real-world stock photographs** paired directly with spoken audio and phonetic spellings (no foreign script required to start).
+
+## Play Live
+- **All Languages Hub:** https://0xroshii.github.io/photo-market/
+- **Mandarin Snap (Pinyin + `zh-CN` voice):** https://0xroshii.github.io/photo-market/mandarin/
+- **Thai Snap (Romanized Thai + `th-TH` voice):** https://0xroshii.github.io/photo-market/thai/
+- **Greek Snap (Romanized Greek + `el-GR` voice):** https://0xroshii.github.io/photo-market/greek/
+
+## Features
+- **180 real photographs** across 7 everyday categories (Animals, Food & Drinks, Transport & Street, People & Family, Places & Nature, Everyday Objects, Clothing & Daily).
+- **Direct concept wiring:** Match photos directly to spoken words and romanized spellings—English + memory hooks appear only if you miss a card.
+- **Native speech audio:** Uses built-in browser `speechSynthesis` (`zh-CN`, `th-TH`, `el-GR`), with optional native script toggle in Settings.
+- **Mobile & offline friendly:** Single self-contained HTML per language (~4.5 MB with all 180 WebP photos embedded). On iPhone/iPad, open in Safari and tap **Share → Add to Home Screen**.
+
+## Licenses
+- Game code: [MIT License](LICENSE)
+- Photography attributions & open licenses: [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)
