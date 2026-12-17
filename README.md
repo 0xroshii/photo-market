@@ -1,6 +1,6 @@
 # Photo Market
 
-Browser-based visual vocabulary matching games using **180 real-world stock photographs** paired directly with spoken audio and phonetic spellings (no foreign script required to start).
+Browser-based visual vocabulary matching games using **234 real-world stock photographs** paired directly with spoken audio and phonetic spellings (no foreign script required to start).
 
 ## Play Live
 - **All Languages Hub:** https://0xroshii.github.io/photo-market/
@@ -19,10 +19,10 @@ Browser-based visual vocabulary matching games using **180 real-world stock phot
 - **English Snap (Everyday English + `en-US` voice):** https://0xroshii.github.io/photo-market/english/
 
 ## Features
-- **180 real photographs** across 7 everyday categories (Animals, Food & Drinks, Transport & Street, People & Family, Places & Nature, Everyday Objects, Clothing & Daily).
+- **234 real photographs** across 10 categories (Animals, Food & Drinks, Transport & Street, People & Family, Places & Nature, Everyday Objects, Clothing & Daily, Technology & AI, Finance & Trading, Romance).
 - **Direct concept wiring:** Match photos directly to spoken words and romanized spellings—English + memory hooks appear only if you miss a card.
 - **Native speech audio:** Uses built-in browser `speechSynthesis` (`zh-CN`, `th-TH`, `el-GR`, `es-MX`, `fr-FR`, `ru-RU`, `ja-JP`, `de-DE`, `ar-SA`, `haw`, `vi-VN`, `pt-BR`, `en-US`), with optional native script / pronunciation guide toggle in Settings.
-- **Mobile & offline friendly:** Each language file embeds its 180 WebP photos and game logic. Keep the `ui/` folder alongside the language folders for the illustrated interface. A language file copied alone retains the original built-in styles. On iPhone/iPad, open in Safari and tap **Share → Add to Home Screen**.
+- **Mobile & offline friendly:** Each language file embeds its 234 WebP photos and game logic. Keep the `ui/` folder alongside the language folders for the illustrated interface. A language file copied alone retains the original built-in styles. On iPhone/iPad, open in Safari and tap **Share → Add to Home Screen**.
 
 ## Interface
 Open `index.html` from an extracted copy or serve the repository as static files. No build step is required. The language grid uses `ui/hub.css`. All thirteen games share `ui/base.css`, `ui/game.css` and `ui/game.js`. The mobile shift picker uses the existing game buttons for its labels, saved scores and selections. Keep the shell list in `sw.js` in sync with new offline assets.
