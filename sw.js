@@ -1,4 +1,4 @@
-const CACHE = 'photo-market-v11';
+const CACHE = 'photo-market-v12';
 const languages = ['mandarin', 'thai', 'greek', 'spanish', 'french', 'russian', 'japanese', 'german', 'arabic', 'hawaiian', 'vietnamese', 'portuguese', 'english'];
 const SHELL = [
   './', './index.html', './manifest.webmanifest', './icon.png',

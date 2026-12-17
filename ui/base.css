@@ -69,6 +69,7 @@ img[src$="/spanish.webp"] { object-position: 66% }
 img[src$="/hawaiian.webp"] { object-position: 26% }
 img[src$="/vietnamese.webp"] { object-position: 46% }
 img[src$="/portuguese.webp"] { object-position: 69% }
+img[src$="/english.webp"] { object-position: 63% }
 code, kbd { font: inherit; font-weight: 650 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
