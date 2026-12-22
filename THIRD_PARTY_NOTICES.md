@@ -238,3 +238,27 @@ All real-world photographs in `assets/photos/*.webp` are sourced from open-licen
 | `window` | stocksnap | cc0 | Nathan Fertig | https://stocksnap.io/photo/white-window-LMUGL3LQ7X |
 | `wine` | stocksnap | cc0 | Jamie Street | https://stocksnap.io/photo/red-wine-3T4TRK0WXS |
 | `woman` | stocksnap | cc0 | Authentic Stock | https://stocksnap.io/photo/beauty-woman-6N8ZMJNQU6 |
+| `driving` | commons | CC0-1.0 | Nicolai Berntsen | https://commons.wikimedia.org/wiki/File:Driving_a_Mercedes_(Unsplash).jpg |
+| `hail_taxi` | commons | CC-BY-2.0 | Timothy Krause | https://commons.wikimedia.org/wiki/File:Hailing_a_cab.jpg |
+| `bus_stop` | commons | CC-BY-4.0 | Petri Sipilä | https://commons.wikimedia.org/wiki/File:People_at_bus_stop_at_Pasila_railway_station_in_Helsinki,_Finland,_2022_September.jpg |
+| `steamed_bun` | commons | CC BY-SA 3.0 | ProjectManhattan | https://commons.wikimedia.org/wiki/File:Big_Soup_Bao.jpg |
+| `singing` | commons | CC BY-SA 4.0 | Krzysztof Popławski | https://commons.wikimedia.org/wiki/File:Ijahman_Levi_-_24_Ostr%C3%B3da_Reggae_Festival_2025,_Scena_G%C5%82%C3%B3wna_na_stadionie_-_Red_Stage,_KsP_11620111.jpg |
+| `eating` | commons | CC BY-SA 3.0 | Philajack | https://commons.wikimedia.org/wiki/File:Man_eating_Charlie%27s_Pizza.jpg |
+| `making_call` | commons | Public domain | Rhoda Baer (Photographer) | https://commons.wikimedia.org/wiki/File:Woman_talking_on_phone.jpg |
+| `telephone` | commons | CC BY-SA 3.0 | Berthold Werner | https://commons.wikimedia.org/wiki/File:Telefon_BW_2012-02-18_13-44-32.JPG |
+| `movie` | commons | CC BY-SA 3.0 | Jorge Royan | https://commons.wikimedia.org/wiki/File:A_Muslim_couple_sitting_wearing_3D_goggles,_Auckland_-_0740.jpg |
+| `cinema` | commons | CC BY-SA 4.0 | Ajznponar | https://commons.wikimedia.org/wiki/File:Ptuj,_city_cinema.jpg |
+| `reading` | commons | CC BY 2.0 | Seattle Municipal Archives  from Seattle, WA | https://commons.wikimedia.org/wiki/File:Woman_reading,_2003_(3253265421).jpg |
+| `happy` | commons | CC BY 2.0 | Bùi Linh Ngân from Hanoi, Vietnam | https://commons.wikimedia.org/wiki/File:Girl_of_Vietnam.jpg |
+| `drinking` | commons | CC BY 2.0 | Club Soda Guide | https://commons.wikimedia.org/wiki/File:Woman_drinking.jpg |
+| `cold` | commons | CC BY-SA 4.0 | Mikhail Kapychka | https://commons.wikimedia.org/wiki/File:Cold_winter.jpg |
+| `selling` | commons | CC BY 2.0 | James (Jim) Gordon | https://commons.wikimedia.org/wiki/File:A_fruit_vendor_at_a_market_in_Baghdad,_Iraq.jpg |
+| `beautiful` | commons | CC0 | Saosukham | https://commons.wikimedia.org/wiki/File:Flowers_(33085).jpg |
+| `bookstore` | commons | CC BY-SA 2.0 | Andy F | https://commons.wikimedia.org/wiki/File:Bookshop_interior,_Burford_-_geograph.org.uk_-_1671799.jpg |
+| `sleeping` | commons | CC BY-SA 3.0 | Panduh562 | https://commons.wikimedia.org/wiki/File:Person_Sleeping.JPG |
+| `playing` | commons | CC BY 3.0 | LLmossin | https://commons.wikimedia.org/wiki/File:Little_Guest_Shooting_(7).jpg |
+| `lunch` | commons | CC BY-SA 2.0 | hirotomo t  from japan | https://commons.wikimedia.org/wiki/File:Hospital_launch.jpg |
+| `writing` | commons | CC BY-SA 4.0 | Alain Godon | https://commons.wikimedia.org/wiki/File:AlainGodon.jpg |
+| `resting` | commons | CC BY 2.0 | Shixart1985 | https://commons.wikimedia.org/wiki/File:Woman_resting_after_an_intense_workout_in_a_bright_home_gym.jpg |
+| `clothes` | commons | CC BY-SA 4.0 | Enric | https://commons.wikimedia.org/wiki/File:01_Centre_de_Documentaci%C3%B3_i_Museu_T%C3%A8xtil,_c._Salmer%C3%B3n_25_(Terrassa),_reserva.jpg |
+| `cooking` | commons | CC BY-SA 4.0 | Sixthskin | https://commons.wikimedia.org/wiki/File:Woman_cooking.jpg |

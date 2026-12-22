@@ -4,7 +4,7 @@ Browser-based visual vocabulary matching games using **234 real-world stock phot
 
 ## Play Live
 - **All Languages Hub:** https://0xroshii.github.io/photo-market/
-- **Mandarin Snap (Pinyin + `zh-CN` voice):** https://0xroshii.github.io/photo-market/mandarin/
+- **Mandarin Snap (258 photos + dedicated 55-word HSK 1 shift, Pinyin + `zh-CN` voice):** https://0xroshii.github.io/photo-market/mandarin/
 - **Thai Snap (Romanized Thai + `th-TH` voice):** https://0xroshii.github.io/photo-market/thai/
 - **Greek Snap (Romanized Greek + `el-GR` voice):** https://0xroshii.github.io/photo-market/greek/
 - **Spanish Snap (Everyday Spanish + `es-MX` voice):** https://0xroshii.github.io/photo-market/spanish/
@@ -19,7 +19,7 @@ Browser-based visual vocabulary matching games using **234 real-world stock phot
 - **English Snap (Everyday English + `en-US` voice):** https://0xroshii.github.io/photo-market/english/
 
 ## Features
-- **234 real photographs** across 10 categories (Animals, Food & Drinks, Transport & Street, People & Family, Places & Nature, Everyday Objects, Clothing & Daily, Technology & AI, Finance & Trading, Romance).
+- **234 real photographs** across 10 categories (Animals, Food & Drinks, Transport & Street, People & Family, Places & Nature, Everyday Objects, Clothing & Daily, Technology & AI, Finance & Trading, Romance) — plus **24 additional photos** (258 total across 11 categories, including Actions & Everyday Verbs and a dedicated **55-word HSK 1** shift) in Mandarin Snap.
 - **Direct concept wiring:** Match photos directly to spoken words and romanized spellings—English + memory hooks appear only if you miss a card.
 - **Native speech audio:** Uses built-in browser `speechSynthesis` (`zh-CN`, `th-TH`, `el-GR`, `es-MX`, `fr-FR`, `ru-RU`, `ja-JP`, `de-DE`, `ar-SA`, `haw`, `vi-VN`, `pt-BR`, `en-US`), with optional native script / pronunciation guide toggle in Settings.
 - **Mobile & offline friendly:** Each language file embeds its 234 WebP photos and game logic. Keep the `ui/` folder alongside the language folders for the illustrated interface. A language file copied alone retains the original built-in styles. On iPhone/iPad, open in Safari and tap **Share → Add to Home Screen**.
