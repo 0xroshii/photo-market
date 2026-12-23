@@ -262,3 +262,7 @@ All real-world photographs in `assets/photos/*.webp` are sourced from open-licen
 | `resting` | commons | CC BY 2.0 | Shixart1985 | https://commons.wikimedia.org/wiki/File:Woman_resting_after_an_intense_workout_in_a_bright_home_gym.jpg |
 | `clothes` | commons | CC BY-SA 4.0 | Enric | https://commons.wikimedia.org/wiki/File:01_Centre_de_Documentaci%C3%B3_i_Museu_T%C3%A8xtil,_c._Salmer%C3%B3n_25_(Terrassa),_reserva.jpg |
 | `cooking` | commons | CC BY-SA 4.0 | Sixthskin | https://commons.wikimedia.org/wiki/File:Woman_cooking.jpg |
+| `fruit` | Wikimedia Commons | CC BY-SA 4.0 | Jumbocombo0811 | https://commons.wikimedia.org/wiki/File:Yogurt_fruit_bowl.jpg |
+| `room` | Wikimedia Commons | CC BY-SA 4.0 | Chris Olszewski | https://commons.wikimedia.org/wiki/File:Bedroom,_Interior_of_apartment_in_Brisbane,_2025,_02.jpg |
+| `china` | Wikimedia Commons | CC BY-SA 3.0 | Jakub Hałun | https://commons.wikimedia.org/wiki/File:20090529_Great_Wall_8185.jpg |
+| `mouth` | Wikimedia Commons | CC BY 3.0 | Patrick drot | https://commons.wikimedia.org/wiki/File:Bouche-tech.jpg |
