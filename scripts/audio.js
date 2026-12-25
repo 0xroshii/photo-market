@@ -1,5 +1,7 @@
 // Photo Market audio: procedural Web Audio effects (work offline and muted-voice) plus the pack's native voice
 // through speechSynthesis. Nothing here knows any word: the view passes the pack's ttsText and ttsLang.
+// A page may also carry <script type="application/json" id="photo-audio-clips"> listing recorded clips
+// ({ base, voices, clips: { ttsText: file } }). Those play first; a missing or failed clip uses speechSynthesis.
 (() => {
   let ctx = null, master = null;
   const opts = { sfx: true, voice: true, slow: false };
@@ -78,11 +80,29 @@
       || list.find(v => v.localService) || list[0];
   }
 
+  // Recorded clips: alternate the speakers word by word, and keep the same speaker when a word is replayed.
+  const pack = (() => {
+    try {
+      const el = document.getElementById('photo-audio-clips'), data = el && el.textContent ? JSON.parse(el.textContent) : null;
+      return data && data.clips && Array.isArray(data.voices) && data.voices.length ? data : null;
+    } catch { return null; }
+  })();
+  const player = pack && typeof window.Audio === 'function' ? new window.Audio() : null;
+  let take = 0, turn = -1, last = '';
+  if (player) player.preload = 'auto';
+  function clipFor(text, slow) {
+    const file = player && pack.clips[text];
+    if (!file) return '';
+    if (text !== last) turn = (turn + 1) % pack.voices.length;
+    return (pack.base || 'audio/') + pack.voices[turn] + '/' + file + (slow ? '-slow' : '') + '.mp3';
+  }
+
   function updateNote() {
     if (!lang) return;
     const chosen = pickVoice();
     test.disabled = !opts.voice || !sample;
     if (!opts.voice) note.textContent = 'Turn on Native voice to hear words.';
+    else if (player) note.textContent = 'Recorded voices play first. Device voice for fallback: ' + (chosen ? chosen.name : 'none listed yet') + '.';
     else if (!synth || !window.SpeechSynthesisUtterance) note.textContent = 'Speech is unavailable in this browser.';
     else note.textContent = chosen ? 'Voice: ' + chosen.name : 'No matching voice listed yet. Try the voice test or install a voice for ' + lang + ' on this device.';
   }
@@ -91,6 +111,8 @@
   function stop() {
     clearTimeout(watchdog);
     active = null;
+    take++;
+    if (player) try { player.pause(); } catch { /* Nothing is playing. */ }
     try {
       if (synth?.speaking || synth?.pending) synth.cancel();
     } catch { /* The speech service may be unavailable. */ }
@@ -107,8 +129,32 @@
     setTimeout(() => { if (toast.textContent === message) toast.hidden = true; }, 3500);
   }
 
-  function say(text, isTest = false) {
+  // Play the recorded clip from the tap handler, so mobile browsers allow it. Fall back to speech on any failure.
+  function play(text, slow) {
+    const src = clipFor(text, slow);
+    last = text;
+    if (!src) return false;
+    stop();
+    const id = take, fall = () => { if (id === take) speech(text, false, slow); };
+    player.onerror = fall;
+    try {
+      player.src = src;
+      const started = player.play();
+      if (started && started.catch) started.catch(e => { if (!e || e.name !== 'AbortError') fall(); });
+    } catch { fall(); }
+    return true;
+  }
+
+  // slow: true or false overrides the Slow audio setting for this word.
+  function say(text, isTest = false, slow = null) {
     if (!opts.voice || !text) return;
+    const slowly = slow === null ? opts.slow : slow;
+    if (!isTest && play(text, slowly)) return;
+    last = text;
+    speech(text, isTest, slowly);
+  }
+
+  function speech(text, isTest, slowly) {
     const unavailable = 'Speech unavailable. Try Test voice in Settings.';
     if (!synth || !window.SpeechSynthesisUtterance) {
       report('Speech is unavailable in this browser.', isTest);
@@ -125,7 +171,7 @@
       active = utterance;
       utterance.lang = lang;
       if (selected) utterance.voice = selected;
-      utterance.rate = opts.slow ? 0.6 : 0.85;
+      utterance.rate = slowly ? 0.6 : 0.85;
       let started = false;
       utterance.onstart = () => {
         if (active !== utterance) return;
@@ -164,6 +210,9 @@
     say(sample, true);
   });
   document.getElementById('settingsDone').addEventListener('click', stop);
+  // Optional slow-replay buttons: replay the last word heard at slow speed.
+  const replaySlow = () => { if (last) say(last, false, true); };
+  for (const id of ['slowBtn', 'fixSlow']) document.getElementById(id)?.addEventListener?.('click', replaySlow);
   document.addEventListener('visibilitychange', () => { if (document.hidden) stop(); });
   const voice = {
     setLang(language, example) { lang = language; sample = example; },
@@ -172,7 +221,8 @@
       if (!opts.voice) stop();
       updateNote();
     },
-    say, stop
+    say, stop, replaySlow,
+    get clips() { return !!player; }
   };
 
   window.PhotoAudio = { sfx, voice, opts };

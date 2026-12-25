@@ -1,0 +1,1849 @@
+{
+ "version": 1,
+ "base": "audio/",
+ "voices": {
+  "xiaoxiao": "zh-CN-XiaoxiaoNeural",
+  "yunxi": "zh-CN-YunxiNeural"
+ },
+ "rates": {
+  "normal": "+0%",
+  "slow": "-25%"
+ },
+ "files": "<base><voice>/<id>.mp3, slow: <base><voice>/<id>-slow.mp3",
+ "words": [
+  {
+   "id": "cat",
+   "text": "猫",
+   "pinyin": "māo",
+   "english": "cat",
+   "hsk1": true
+  },
+  {
+   "id": "dog",
+   "text": "狗",
+   "pinyin": "gǒu",
+   "english": "dog",
+   "hsk1": true
+  },
+  {
+   "id": "bird",
+   "text": "鸟",
+   "pinyin": "niǎo",
+   "english": "bird",
+   "hsk1": false
+  },
+  {
+   "id": "frog",
+   "text": "青蛙",
+   "pinyin": "qīngwā",
+   "english": "frog",
+   "hsk1": false
+  },
+  {
+   "id": "fish",
+   "text": "鱼",
+   "pinyin": "yú",
+   "english": "fish",
+   "hsk1": false
+  },
+  {
+   "id": "horse",
+   "text": "马",
+   "pinyin": "mǎ",
+   "english": "horse",
+   "hsk1": false
+  },
+  {
+   "id": "cow",
+   "text": "牛",
+   "pinyin": "niú",
+   "english": "cow",
+   "hsk1": false
+  },
+  {
+   "id": "pig",
+   "text": "猪",
+   "pinyin": "zhū",
+   "english": "pig",
+   "hsk1": false
+  },
+  {
+   "id": "chicken",
+   "text": "鸡",
+   "pinyin": "jī",
+   "english": "chicken",
+   "hsk1": false
+  },
+  {
+   "id": "duck",
+   "text": "鸭子",
+   "pinyin": "yāzi",
+   "english": "duck",
+   "hsk1": false
+  },
+  {
+   "id": "rabbit",
+   "text": "兔子",
+   "pinyin": "tùzi",
+   "english": "rabbit",
+   "hsk1": false
+  },
+  {
+   "id": "bear",
+   "text": "熊",
+   "pinyin": "xióng",
+   "english": "bear",
+   "hsk1": false
+  },
+  {
+   "id": "monkey",
+   "text": "猴子",
+   "pinyin": "hóuzi",
+   "english": "monkey",
+   "hsk1": false
+  },
+  {
+   "id": "elephant",
+   "text": "大象",
+   "pinyin": "dàxiàng",
+   "english": "elephant",
+   "hsk1": false
+  },
+  {
+   "id": "tiger",
+   "text": "老虎",
+   "pinyin": "lǎohǔ",
+   "english": "tiger",
+   "hsk1": false
+  },
+  {
+   "id": "lion",
+   "text": "狮子",
+   "pinyin": "shīzi",
+   "english": "lion",
+   "hsk1": false
+  },
+  {
+   "id": "panda",
+   "text": "熊猫",
+   "pinyin": "xióngmāo",
+   "english": "panda",
+   "hsk1": false
+  },
+  {
+   "id": "turtle",
+   "text": "乌龟",
+   "pinyin": "wūguī",
+   "english": "turtle",
+   "hsk1": false
+  },
+  {
+   "id": "snake",
+   "text": "蛇",
+   "pinyin": "shé",
+   "english": "snake",
+   "hsk1": false
+  },
+  {
+   "id": "butterfly",
+   "text": "蝴蝶",
+   "pinyin": "húdié",
+   "english": "butterfly",
+   "hsk1": false
+  },
+  {
+   "id": "bee",
+   "text": "蜜蜂",
+   "pinyin": "mìfēng",
+   "english": "bee",
+   "hsk1": false
+  },
+  {
+   "id": "spider",
+   "text": "蜘蛛",
+   "pinyin": "zhīzhū",
+   "english": "spider",
+   "hsk1": false
+  },
+  {
+   "id": "shark",
+   "text": "鲨鱼",
+   "pinyin": "shāyú",
+   "english": "shark",
+   "hsk1": false
+  },
+  {
+   "id": "whale",
+   "text": "鲸鱼",
+   "pinyin": "jīngyú",
+   "english": "whale",
+   "hsk1": false
+  },
+  {
+   "id": "dolphin",
+   "text": "海豚",
+   "pinyin": "hǎitún",
+   "english": "dolphin",
+   "hsk1": false
+  },
+  {
+   "id": "mouse",
+   "text": "老鼠",
+   "pinyin": "lǎoshǔ",
+   "english": "mouse",
+   "hsk1": false
+  },
+  {
+   "id": "sheep",
+   "text": "羊",
+   "pinyin": "yáng",
+   "english": "sheep",
+   "hsk1": false
+  },
+  {
+   "id": "goat",
+   "text": "山羊",
+   "pinyin": "shānyáng",
+   "english": "goat",
+   "hsk1": false
+  },
+  {
+   "id": "deer",
+   "text": "鹿",
+   "pinyin": "lù",
+   "english": "deer",
+   "hsk1": false
+  },
+  {
+   "id": "fox",
+   "text": "狐狸",
+   "pinyin": "húli",
+   "english": "fox",
+   "hsk1": false
+  },
+  {
+   "id": "water",
+   "text": "水",
+   "pinyin": "shuǐ",
+   "english": "water",
+   "hsk1": true
+  },
+  {
+   "id": "tea",
+   "text": "茶",
+   "pinyin": "chá",
+   "english": "tea",
+   "hsk1": true
+  },
+  {
+   "id": "milk_tea",
+   "text": "奶茶",
+   "pinyin": "nǎichá",
+   "english": "milk tea",
+   "hsk1": false
+  },
+  {
+   "id": "green_tea",
+   "text": "绿茶",
+   "pinyin": "lǜchá",
+   "english": "green tea",
+   "hsk1": false
+  },
+  {
+   "id": "beer",
+   "text": "啤酒",
+   "pinyin": "píjiǔ",
+   "english": "beer",
+   "hsk1": false
+  },
+  {
+   "id": "soda",
+   "text": "汽水",
+   "pinyin": "qìshuǐ",
+   "english": "soda",
+   "hsk1": false
+  },
+  {
+   "id": "cola",
+   "text": "可乐",
+   "pinyin": "kělè",
+   "english": "cola",
+   "hsk1": false
+  },
+  {
+   "id": "rice",
+   "text": "米饭",
+   "pinyin": "mǐfàn",
+   "english": "rice",
+   "hsk1": true
+  },
+  {
+   "id": "chocolate",
+   "text": "巧克力",
+   "pinyin": "qiǎokèlì",
+   "english": "chocolate",
+   "hsk1": false
+  },
+  {
+   "id": "ice_cream",
+   "text": "冰淇淋",
+   "pinyin": "bīngqílín",
+   "english": "ice cream",
+   "hsk1": false
+  },
+  {
+   "id": "coffee",
+   "text": "咖啡",
+   "pinyin": "kāfēi",
+   "english": "coffee",
+   "hsk1": false
+  },
+  {
+   "id": "milk",
+   "text": "牛奶",
+   "pinyin": "niúnǎi",
+   "english": "milk",
+   "hsk1": true
+  },
+  {
+   "id": "juice",
+   "text": "果汁",
+   "pinyin": "guǒzhī",
+   "english": "juice",
+   "hsk1": false
+  },
+  {
+   "id": "wine",
+   "text": "红酒",
+   "pinyin": "hóngjiǔ",
+   "english": "red wine",
+   "hsk1": false
+  },
+  {
+   "id": "ice",
+   "text": "冰块",
+   "pinyin": "bīngkuài",
+   "english": "ice",
+   "hsk1": false
+  },
+  {
+   "id": "apple",
+   "text": "苹果",
+   "pinyin": "píngguǒ",
+   "english": "apple",
+   "hsk1": true
+  },
+  {
+   "id": "banana",
+   "text": "香蕉",
+   "pinyin": "xiāngjiāo",
+   "english": "banana",
+   "hsk1": false
+  },
+  {
+   "id": "orange",
+   "text": "橙子",
+   "pinyin": "chéngzi",
+   "english": "orange",
+   "hsk1": false
+  },
+  {
+   "id": "strawberry",
+   "text": "草莓",
+   "pinyin": "cǎoméi",
+   "english": "strawberry",
+   "hsk1": false
+  },
+  {
+   "id": "watermelon",
+   "text": "西瓜",
+   "pinyin": "xīguā",
+   "english": "watermelon",
+   "hsk1": false
+  },
+  {
+   "id": "grape",
+   "text": "葡萄",
+   "pinyin": "pútao",
+   "english": "grape",
+   "hsk1": false
+  },
+  {
+   "id": "mango",
+   "text": "芒果",
+   "pinyin": "mángguǒ",
+   "english": "mango",
+   "hsk1": false
+  },
+  {
+   "id": "pineapple",
+   "text": "菠萝",
+   "pinyin": "bōluó",
+   "english": "pineapple",
+   "hsk1": false
+  },
+  {
+   "id": "coconut",
+   "text": "椰子",
+   "pinyin": "yēzi",
+   "english": "coconut",
+   "hsk1": false
+  },
+  {
+   "id": "lemon",
+   "text": "柠檬",
+   "pinyin": "níngméng",
+   "english": "lemon",
+   "hsk1": false
+  },
+  {
+   "id": "egg",
+   "text": "鸡蛋",
+   "pinyin": "jīdàn",
+   "english": "egg",
+   "hsk1": true
+  },
+  {
+   "id": "bread",
+   "text": "面包",
+   "pinyin": "miànbāo",
+   "english": "bread",
+   "hsk1": true
+  },
+  {
+   "id": "noodles",
+   "text": "面条",
+   "pinyin": "miàntiáo",
+   "english": "noodles",
+   "hsk1": false
+  },
+  {
+   "id": "soup",
+   "text": "汤",
+   "pinyin": "tāng",
+   "english": "soup",
+   "hsk1": false
+  },
+  {
+   "id": "dumplings",
+   "text": "饺子",
+   "pinyin": "jiǎozi",
+   "english": "dumplings",
+   "hsk1": true
+  },
+  {
+   "id": "steak",
+   "text": "牛排",
+   "pinyin": "niúpái",
+   "english": "steak",
+   "hsk1": false
+  },
+  {
+   "id": "pizza",
+   "text": "披萨",
+   "pinyin": "pīsà",
+   "english": "pizza",
+   "hsk1": false
+  },
+  {
+   "id": "burger",
+   "text": "汉堡",
+   "pinyin": "hànbǎo",
+   "english": "burger",
+   "hsk1": false
+  },
+  {
+   "id": "cake",
+   "text": "蛋糕",
+   "pinyin": "dàngāo",
+   "english": "cake",
+   "hsk1": false
+  },
+  {
+   "id": "tomato",
+   "text": "西红柿",
+   "pinyin": "xīhóngshì",
+   "english": "tomato",
+   "hsk1": false
+  },
+  {
+   "id": "potato",
+   "text": "土豆",
+   "pinyin": "tǔdòu",
+   "english": "potato",
+   "hsk1": false
+  },
+  {
+   "id": "airplane",
+   "text": "飞机",
+   "pinyin": "fēijī",
+   "english": "airplane",
+   "hsk1": true
+  },
+  {
+   "id": "car",
+   "text": "汽车",
+   "pinyin": "qìchē",
+   "english": "car",
+   "hsk1": false
+  },
+  {
+   "id": "motorcycle",
+   "text": "摩托车",
+   "pinyin": "mótuōchē",
+   "english": "motorcycle",
+   "hsk1": false
+  },
+  {
+   "id": "gasoline",
+   "text": "汽油",
+   "pinyin": "qìyóu",
+   "english": "gasoline",
+   "hsk1": false
+  },
+  {
+   "id": "bicycle",
+   "text": "自行车",
+   "pinyin": "zìxíngchē",
+   "english": "bicycle",
+   "hsk1": false
+  },
+  {
+   "id": "bus",
+   "text": "公交车",
+   "pinyin": "gōngjiāochē",
+   "english": "bus",
+   "hsk1": false
+  },
+  {
+   "id": "taxi",
+   "text": "出租车",
+   "pinyin": "chūzūchē",
+   "english": "taxi",
+   "hsk1": true
+  },
+  {
+   "id": "train",
+   "text": "火车",
+   "pinyin": "huǒchē",
+   "english": "train",
+   "hsk1": true
+  },
+  {
+   "id": "subway",
+   "text": "地铁",
+   "pinyin": "dìtiě",
+   "english": "subway",
+   "hsk1": false
+  },
+  {
+   "id": "driving",
+   "text": "开车",
+   "pinyin": "kāichē",
+   "english": "drive (a car)",
+   "hsk1": true
+  },
+  {
+   "id": "hail_taxi",
+   "text": "打车",
+   "pinyin": "dǎchē",
+   "english": "take / hail a taxi",
+   "hsk1": false
+  },
+  {
+   "id": "bus_stop",
+   "text": "车站",
+   "pinyin": "chēzhàn",
+   "english": "station / stop",
+   "hsk1": false
+  },
+  {
+   "id": "boat",
+   "text": "船",
+   "pinyin": "chuán",
+   "english": "boat",
+   "hsk1": false
+  },
+  {
+   "id": "rocket",
+   "text": "火箭",
+   "pinyin": "huǒjiàn",
+   "english": "rocket",
+   "hsk1": false
+  },
+  {
+   "id": "truck",
+   "text": "卡车",
+   "pinyin": "kǎchē",
+   "english": "truck",
+   "hsk1": false
+  },
+  {
+   "id": "helicopter",
+   "text": "直升机",
+   "pinyin": "zhíshēngjī",
+   "english": "helicopter",
+   "hsk1": false
+  },
+  {
+   "id": "ambulance",
+   "text": "救护车",
+   "pinyin": "jiùhùchē",
+   "english": "ambulance",
+   "hsk1": false
+  },
+  {
+   "id": "police_car",
+   "text": "警车",
+   "pinyin": "jǐngchē",
+   "english": "police car",
+   "hsk1": false
+  },
+  {
+   "id": "fire_truck",
+   "text": "消防车",
+   "pinyin": "xiāofángchē",
+   "english": "fire truck",
+   "hsk1": false
+  },
+  {
+   "id": "traffic_light",
+   "text": "红绿灯",
+   "pinyin": "hónglǜdēng",
+   "english": "traffic light",
+   "hsk1": false
+  },
+  {
+   "id": "bridge",
+   "text": "桥",
+   "pinyin": "qiáo",
+   "english": "bridge",
+   "hsk1": false
+  },
+  {
+   "id": "road",
+   "text": "马路",
+   "pinyin": "mǎlù",
+   "english": "road",
+   "hsk1": false
+  },
+  {
+   "id": "airport",
+   "text": "机场",
+   "pinyin": "jīchǎng",
+   "english": "airport",
+   "hsk1": false
+  },
+  {
+   "id": "boy",
+   "text": "男孩",
+   "pinyin": "nánhái",
+   "english": "boy",
+   "hsk1": false
+  },
+  {
+   "id": "girl",
+   "text": "女孩",
+   "pinyin": "nǚhái",
+   "english": "girl",
+   "hsk1": false
+  },
+  {
+   "id": "man",
+   "text": "男人",
+   "pinyin": "nánrén",
+   "english": "man",
+   "hsk1": false
+  },
+  {
+   "id": "woman",
+   "text": "女人",
+   "pinyin": "nǚrén",
+   "english": "woman",
+   "hsk1": false
+  },
+  {
+   "id": "baby",
+   "text": "宝宝",
+   "pinyin": "bǎobao",
+   "english": "baby",
+   "hsk1": false
+  },
+  {
+   "id": "grandpa",
+   "text": "爷爷",
+   "pinyin": "yéye",
+   "english": "grandpa",
+   "hsk1": false
+  },
+  {
+   "id": "grandma",
+   "text": "奶奶",
+   "pinyin": "nǎinai",
+   "english": "grandma",
+   "hsk1": false
+  },
+  {
+   "id": "dad",
+   "text": "爸爸",
+   "pinyin": "bàba",
+   "english": "dad",
+   "hsk1": true
+  },
+  {
+   "id": "mom",
+   "text": "妈妈",
+   "pinyin": "māma",
+   "english": "mom",
+   "hsk1": true
+  },
+  {
+   "id": "family",
+   "text": "家人",
+   "pinyin": "jiārén",
+   "english": "family",
+   "hsk1": true
+  },
+  {
+   "id": "friends",
+   "text": "朋友",
+   "pinyin": "péngyou",
+   "english": "friends",
+   "hsk1": true
+  },
+  {
+   "id": "doctor",
+   "text": "医生",
+   "pinyin": "yīshēng",
+   "english": "doctor",
+   "hsk1": true
+  },
+  {
+   "id": "nurse",
+   "text": "护士",
+   "pinyin": "hùshi",
+   "english": "nurse",
+   "hsk1": false
+  },
+  {
+   "id": "teacher",
+   "text": "老师",
+   "pinyin": "lǎoshī",
+   "english": "teacher",
+   "hsk1": true
+  },
+  {
+   "id": "police_officer",
+   "text": "警察",
+   "pinyin": "jǐngchá",
+   "english": "police officer",
+   "hsk1": false
+  },
+  {
+   "id": "chef",
+   "text": "厨师",
+   "pinyin": "chúshī",
+   "english": "chef",
+   "hsk1": false
+  },
+  {
+   "id": "student",
+   "text": "学生",
+   "pinyin": "xuéshēng",
+   "english": "student",
+   "hsk1": true
+  },
+  {
+   "id": "firefighter",
+   "text": "消防员",
+   "pinyin": "xiāofángyuán",
+   "english": "firefighter",
+   "hsk1": false
+  },
+  {
+   "id": "house",
+   "text": "房子",
+   "pinyin": "fángzi",
+   "english": "house",
+   "hsk1": false
+  },
+  {
+   "id": "hotel",
+   "text": "酒店",
+   "pinyin": "jiǔdiàn",
+   "english": "hotel",
+   "hsk1": false
+  },
+  {
+   "id": "restaurant",
+   "text": "餐厅",
+   "pinyin": "cāntīng",
+   "english": "restaurant",
+   "hsk1": false
+  },
+  {
+   "id": "cafe",
+   "text": "咖啡馆",
+   "pinyin": "kāfēiguǎn",
+   "english": "cafe",
+   "hsk1": false
+  },
+  {
+   "id": "supermarket",
+   "text": "超市",
+   "pinyin": "chāoshì",
+   "english": "supermarket",
+   "hsk1": true
+  },
+  {
+   "id": "hospital",
+   "text": "医院",
+   "pinyin": "yīyuàn",
+   "english": "hospital",
+   "hsk1": true
+  },
+  {
+   "id": "school",
+   "text": "学校",
+   "pinyin": "xuéxiào",
+   "english": "school",
+   "hsk1": true
+  },
+  {
+   "id": "bank",
+   "text": "银行",
+   "pinyin": "yínháng",
+   "english": "bank",
+   "hsk1": false
+  },
+  {
+   "id": "park",
+   "text": "公园",
+   "pinyin": "gōngyuán",
+   "english": "park",
+   "hsk1": false
+  },
+  {
+   "id": "gym",
+   "text": "健身房",
+   "pinyin": "jiànshēnfáng",
+   "english": "gym",
+   "hsk1": false
+  },
+  {
+   "id": "beach",
+   "text": "海滩",
+   "pinyin": "hǎitān",
+   "english": "beach",
+   "hsk1": false
+  },
+  {
+   "id": "ocean",
+   "text": "大海",
+   "pinyin": "dàhǎi",
+   "english": "ocean",
+   "hsk1": false
+  },
+  {
+   "id": "island",
+   "text": "海岛",
+   "pinyin": "hǎidǎo",
+   "english": "island",
+   "hsk1": false
+  },
+  {
+   "id": "mountain",
+   "text": "山",
+   "pinyin": "shān",
+   "english": "mountain",
+   "hsk1": false
+  },
+  {
+   "id": "river",
+   "text": "河",
+   "pinyin": "hé",
+   "english": "river",
+   "hsk1": false
+  },
+  {
+   "id": "lake",
+   "text": "湖",
+   "pinyin": "hú",
+   "english": "lake",
+   "hsk1": false
+  },
+  {
+   "id": "forest",
+   "text": "森林",
+   "pinyin": "sēnlín",
+   "english": "forest",
+   "hsk1": false
+  },
+  {
+   "id": "tree",
+   "text": "树",
+   "pinyin": "shù",
+   "english": "tree",
+   "hsk1": false
+  },
+  {
+   "id": "flower",
+   "text": "花",
+   "pinyin": "huā",
+   "english": "flower",
+   "hsk1": false
+  },
+  {
+   "id": "grass",
+   "text": "草",
+   "pinyin": "cǎo",
+   "english": "grass",
+   "hsk1": false
+  },
+  {
+   "id": "sun",
+   "text": "太阳",
+   "pinyin": "tàiyáng",
+   "english": "sun",
+   "hsk1": false
+  },
+  {
+   "id": "moon",
+   "text": "月亮",
+   "pinyin": "yuèliang",
+   "english": "moon",
+   "hsk1": false
+  },
+  {
+   "id": "star",
+   "text": "星星",
+   "pinyin": "xīngxing",
+   "english": "star",
+   "hsk1": false
+  },
+  {
+   "id": "cloud",
+   "text": "云",
+   "pinyin": "yún",
+   "english": "cloud",
+   "hsk1": false
+  },
+  {
+   "id": "rain",
+   "text": "雨",
+   "pinyin": "yǔ",
+   "english": "rain",
+   "hsk1": true
+  },
+  {
+   "id": "snow",
+   "text": "雪",
+   "pinyin": "xuě",
+   "english": "snow",
+   "hsk1": true
+  },
+  {
+   "id": "fire",
+   "text": "火",
+   "pinyin": "huǒ",
+   "english": "fire",
+   "hsk1": false
+  },
+  {
+   "id": "rainbow",
+   "text": "彩虹",
+   "pinyin": "cǎihóng",
+   "english": "rainbow",
+   "hsk1": false
+  },
+  {
+   "id": "phone",
+   "text": "手机",
+   "pinyin": "shǒujī",
+   "english": "phone",
+   "hsk1": true
+  },
+  {
+   "id": "laptop",
+   "text": "电脑",
+   "pinyin": "diànnǎo",
+   "english": "laptop",
+   "hsk1": true
+  },
+  {
+   "id": "camera",
+   "text": "相机",
+   "pinyin": "xiàngjī",
+   "english": "camera",
+   "hsk1": false
+  },
+  {
+   "id": "tv",
+   "text": "电视",
+   "pinyin": "diànshì",
+   "english": "TV",
+   "hsk1": true
+  },
+  {
+   "id": "headphones",
+   "text": "耳机",
+   "pinyin": "ěrjī",
+   "english": "headphones",
+   "hsk1": false
+  },
+  {
+   "id": "book",
+   "text": "书",
+   "pinyin": "shū",
+   "english": "book",
+   "hsk1": true
+  },
+  {
+   "id": "pen",
+   "text": "笔",
+   "pinyin": "bǐ",
+   "english": "pen",
+   "hsk1": false
+  },
+  {
+   "id": "backpack",
+   "text": "书包",
+   "pinyin": "shūbāo",
+   "english": "backpack",
+   "hsk1": false
+  },
+  {
+   "id": "wallet",
+   "text": "钱包",
+   "pinyin": "qiánbāo",
+   "english": "wallet",
+   "hsk1": false
+  },
+  {
+   "id": "money",
+   "text": "钱",
+   "pinyin": "qián",
+   "english": "money",
+   "hsk1": true
+  },
+  {
+   "id": "passport",
+   "text": "护照",
+   "pinyin": "hùzhào",
+   "english": "passport",
+   "hsk1": false
+  },
+  {
+   "id": "key",
+   "text": "钥匙",
+   "pinyin": "yàoshi",
+   "english": "key",
+   "hsk1": false
+  },
+  {
+   "id": "watch",
+   "text": "手表",
+   "pinyin": "shǒubiǎo",
+   "english": "watch",
+   "hsk1": false
+  },
+  {
+   "id": "glasses",
+   "text": "眼镜",
+   "pinyin": "yǎnjìng",
+   "english": "glasses",
+   "hsk1": false
+  },
+  {
+   "id": "sunglasses",
+   "text": "墨镜",
+   "pinyin": "mòjìng",
+   "english": "sunglasses",
+   "hsk1": false
+  },
+  {
+   "id": "cup",
+   "text": "杯子",
+   "pinyin": "bēizi",
+   "english": "cup",
+   "hsk1": true
+  },
+  {
+   "id": "bottle",
+   "text": "瓶子",
+   "pinyin": "píngzi",
+   "english": "bottle",
+   "hsk1": false
+  },
+  {
+   "id": "bowl",
+   "text": "碗",
+   "pinyin": "wǎn",
+   "english": "bowl",
+   "hsk1": false
+  },
+  {
+   "id": "plate",
+   "text": "盘子",
+   "pinyin": "pánzi",
+   "english": "plate",
+   "hsk1": false
+  },
+  {
+   "id": "spoon",
+   "text": "勺子",
+   "pinyin": "sháozi",
+   "english": "spoon",
+   "hsk1": false
+  },
+  {
+   "id": "fork",
+   "text": "叉子",
+   "pinyin": "chāzi",
+   "english": "fork",
+   "hsk1": false
+  },
+  {
+   "id": "knife",
+   "text": "刀",
+   "pinyin": "dāo",
+   "english": "knife",
+   "hsk1": false
+  },
+  {
+   "id": "chopsticks",
+   "text": "筷子",
+   "pinyin": "kuàizi",
+   "english": "chopsticks",
+   "hsk1": false
+  },
+  {
+   "id": "table",
+   "text": "桌子",
+   "pinyin": "zhuōzi",
+   "english": "table",
+   "hsk1": true
+  },
+  {
+   "id": "chair",
+   "text": "椅子",
+   "pinyin": "yǐzi",
+   "english": "chair",
+   "hsk1": true
+  },
+  {
+   "id": "bed",
+   "text": "床",
+   "pinyin": "chuáng",
+   "english": "bed",
+   "hsk1": false
+  },
+  {
+   "id": "door",
+   "text": "门",
+   "pinyin": "mén",
+   "english": "door",
+   "hsk1": false
+  },
+  {
+   "id": "window",
+   "text": "窗户",
+   "pinyin": "chuānghu",
+   "english": "window",
+   "hsk1": false
+  },
+  {
+   "id": "lamp",
+   "text": "灯",
+   "pinyin": "dēng",
+   "english": "lamp",
+   "hsk1": false
+  },
+  {
+   "id": "umbrella",
+   "text": "雨伞",
+   "pinyin": "yǔsǎn",
+   "english": "umbrella",
+   "hsk1": false
+  },
+  {
+   "id": "shirt",
+   "text": "衬衫",
+   "pinyin": "chènshān",
+   "english": "shirt",
+   "hsk1": false
+  },
+  {
+   "id": "tshirt",
+   "text": "T恤",
+   "pinyin": "tīxù",
+   "english": "t-shirt",
+   "hsk1": false
+  },
+  {
+   "id": "pants",
+   "text": "裤子",
+   "pinyin": "kùzi",
+   "english": "pants",
+   "hsk1": false
+  },
+  {
+   "id": "shorts",
+   "text": "短裤",
+   "pinyin": "duǎnkù",
+   "english": "shorts",
+   "hsk1": false
+  },
+  {
+   "id": "dress",
+   "text": "裙子",
+   "pinyin": "qúnzi",
+   "english": "dress",
+   "hsk1": false
+  },
+  {
+   "id": "jacket",
+   "text": "外套",
+   "pinyin": "wàitào",
+   "english": "jacket",
+   "hsk1": false
+  },
+  {
+   "id": "hat",
+   "text": "帽子",
+   "pinyin": "màozi",
+   "english": "hat",
+   "hsk1": false
+  },
+  {
+   "id": "shoes",
+   "text": "鞋子",
+   "pinyin": "xiézi",
+   "english": "shoes",
+   "hsk1": false
+  },
+  {
+   "id": "socks",
+   "text": "袜子",
+   "pinyin": "wàzi",
+   "english": "socks",
+   "hsk1": false
+  },
+  {
+   "id": "towel",
+   "text": "毛巾",
+   "pinyin": "máojīn",
+   "english": "towel",
+   "hsk1": false
+  },
+  {
+   "id": "toothbrush",
+   "text": "牙刷",
+   "pinyin": "yáshuā",
+   "english": "toothbrush",
+   "hsk1": false
+  },
+  {
+   "id": "soap",
+   "text": "肥皂",
+   "pinyin": "féizào",
+   "english": "soap",
+   "hsk1": false
+  },
+  {
+   "id": "mirror",
+   "text": "镜子",
+   "pinyin": "jìngzi",
+   "english": "mirror",
+   "hsk1": false
+  },
+  {
+   "id": "clock",
+   "text": "时钟",
+   "pinyin": "shízhōng",
+   "english": "clock",
+   "hsk1": false
+  },
+  {
+   "id": "pillow",
+   "text": "枕头",
+   "pinyin": "zhěntou",
+   "english": "pillow",
+   "hsk1": false
+  },
+  {
+   "id": "scissors",
+   "text": "剪刀",
+   "pinyin": "jiǎndāo",
+   "english": "scissors",
+   "hsk1": false
+  },
+  {
+   "id": "suitcase",
+   "text": "行李箱",
+   "pinyin": "xínglixiāng",
+   "english": "suitcase",
+   "hsk1": false
+  },
+  {
+   "id": "guitar",
+   "text": "吉他",
+   "pinyin": "jítā",
+   "english": "guitar",
+   "hsk1": false
+  },
+  {
+   "id": "robot",
+   "text": "机器人",
+   "pinyin": "jīqìrén",
+   "english": "robot",
+   "hsk1": false
+  },
+  {
+   "id": "microchip",
+   "text": "芯片",
+   "pinyin": "xīnpiàn",
+   "english": "microchip",
+   "hsk1": false
+  },
+  {
+   "id": "server",
+   "text": "服务器",
+   "pinyin": "fúwùqì",
+   "english": "server",
+   "hsk1": false
+  },
+  {
+   "id": "keyboard",
+   "text": "键盘",
+   "pinyin": "jiànpán",
+   "english": "keyboard",
+   "hsk1": false
+  },
+  {
+   "id": "computer_mouse",
+   "text": "鼠标",
+   "pinyin": "shǔbiāo",
+   "english": "computer mouse",
+   "hsk1": false
+  },
+  {
+   "id": "monitor",
+   "text": "显示器",
+   "pinyin": "xiǎnshìqì",
+   "english": "monitor",
+   "hsk1": false
+  },
+  {
+   "id": "drone",
+   "text": "无人机",
+   "pinyin": "wúrénjī",
+   "english": "drone",
+   "hsk1": false
+  },
+  {
+   "id": "vr_headset",
+   "text": "虚拟眼镜",
+   "pinyin": "xūnǐ yǎnjìng",
+   "english": "VR headset",
+   "hsk1": false
+  },
+  {
+   "id": "code",
+   "text": "代码",
+   "pinyin": "dàimǎ",
+   "english": "code",
+   "hsk1": false
+  },
+  {
+   "id": "circuit_board",
+   "text": "电路板",
+   "pinyin": "diànlùbǎn",
+   "english": "circuit board",
+   "hsk1": false
+  },
+  {
+   "id": "battery",
+   "text": "电池",
+   "pinyin": "diànchí",
+   "english": "battery",
+   "hsk1": false
+  },
+  {
+   "id": "charger",
+   "text": "充电器",
+   "pinyin": "chōngdiànqì",
+   "english": "charger",
+   "hsk1": false
+  },
+  {
+   "id": "solar_panel",
+   "text": "太阳能板",
+   "pinyin": "tàiyángnéng bǎn",
+   "english": "solar panel",
+   "hsk1": false
+  },
+  {
+   "id": "satellite",
+   "text": "卫星",
+   "pinyin": "wèixīng",
+   "english": "satellite",
+   "hsk1": false
+  },
+  {
+   "id": "speaker",
+   "text": "音响",
+   "pinyin": "yīnxiǎng",
+   "english": "speaker",
+   "hsk1": false
+  },
+  {
+   "id": "printer",
+   "text": "打印机",
+   "pinyin": "dǎyìnjī",
+   "english": "printer",
+   "hsk1": false
+  },
+  {
+   "id": "tablet",
+   "text": "平板",
+   "pinyin": "píngbǎn",
+   "english": "tablet",
+   "hsk1": false
+  },
+  {
+   "id": "usb_drive",
+   "text": "U盘",
+   "pinyin": "yōupán",
+   "english": "USB drive",
+   "hsk1": false
+  },
+  {
+   "id": "stock_chart",
+   "text": "股票",
+   "pinyin": "gǔpiào",
+   "english": "stock chart",
+   "hsk1": false
+  },
+  {
+   "id": "gold",
+   "text": "黄金",
+   "pinyin": "huángjīn",
+   "english": "gold",
+   "hsk1": false
+  },
+  {
+   "id": "coin",
+   "text": "硬币",
+   "pinyin": "yìngbì",
+   "english": "coin",
+   "hsk1": false
+  },
+  {
+   "id": "credit_card",
+   "text": "信用卡",
+   "pinyin": "xìnyòngkǎ",
+   "english": "credit card",
+   "hsk1": false
+  },
+  {
+   "id": "atm",
+   "text": "取款机",
+   "pinyin": "qǔkuǎnjī",
+   "english": "ATM",
+   "hsk1": false
+  },
+  {
+   "id": "safe",
+   "text": "保险箱",
+   "pinyin": "bǎoxiǎnxiāng",
+   "english": "safe",
+   "hsk1": false
+  },
+  {
+   "id": "calculator",
+   "text": "计算器",
+   "pinyin": "jìsuànqì",
+   "english": "calculator",
+   "hsk1": false
+  },
+  {
+   "id": "receipt",
+   "text": "收据",
+   "pinyin": "shōujù",
+   "english": "receipt",
+   "hsk1": false
+  },
+  {
+   "id": "contract",
+   "text": "合同",
+   "pinyin": "hétong",
+   "english": "contract",
+   "hsk1": false
+  },
+  {
+   "id": "piggy_bank",
+   "text": "存钱罐",
+   "pinyin": "cúnqiánguàn",
+   "english": "piggy bank",
+   "hsk1": false
+  },
+  {
+   "id": "diamond",
+   "text": "钻石",
+   "pinyin": "zuànshí",
+   "english": "diamond",
+   "hsk1": false
+  },
+  {
+   "id": "silver",
+   "text": "白银",
+   "pinyin": "báiyín",
+   "english": "silver",
+   "hsk1": false
+  },
+  {
+   "id": "bitcoin",
+   "text": "比特币",
+   "pinyin": "bǐtèbì",
+   "english": "bitcoin",
+   "hsk1": false
+  },
+  {
+   "id": "briefcase",
+   "text": "公文包",
+   "pinyin": "gōngwénbāo",
+   "english": "briefcase",
+   "hsk1": false
+  },
+  {
+   "id": "stock_exchange",
+   "text": "股市",
+   "pinyin": "gǔshì",
+   "english": "stock exchange",
+   "hsk1": false
+  },
+  {
+   "id": "cash_register",
+   "text": "收银机",
+   "pinyin": "shōuyínjī",
+   "english": "cash register",
+   "hsk1": false
+  },
+  {
+   "id": "real_estate",
+   "text": "房地产",
+   "pinyin": "fángdìchǎn",
+   "english": "real estate",
+   "hsk1": false
+  },
+  {
+   "id": "checkbook",
+   "text": "支票",
+   "pinyin": "zhīpiào",
+   "english": "checkbook",
+   "hsk1": false
+  },
+  {
+   "id": "heart",
+   "text": "爱心",
+   "pinyin": "àixīn",
+   "english": "heart",
+   "hsk1": false
+  },
+  {
+   "id": "rose",
+   "text": "玫瑰",
+   "pinyin": "méigui",
+   "english": "rose",
+   "hsk1": false
+  },
+  {
+   "id": "bouquet",
+   "text": "花束",
+   "pinyin": "huāshù",
+   "english": "bouquet",
+   "hsk1": false
+  },
+  {
+   "id": "ring",
+   "text": "戒指",
+   "pinyin": "jièzhi",
+   "english": "ring",
+   "hsk1": false
+  },
+  {
+   "id": "kiss",
+   "text": "亲吻",
+   "pinyin": "qīnwěn",
+   "english": "kiss",
+   "hsk1": false
+  },
+  {
+   "id": "hug",
+   "text": "拥抱",
+   "pinyin": "yōngbào",
+   "english": "hug",
+   "hsk1": false
+  },
+  {
+   "id": "wedding",
+   "text": "婚礼",
+   "pinyin": "hūnlǐ",
+   "english": "wedding",
+   "hsk1": false
+  },
+  {
+   "id": "candle",
+   "text": "蜡烛",
+   "pinyin": "làzhú",
+   "english": "candle",
+   "hsk1": false
+  },
+  {
+   "id": "love_letter",
+   "text": "情书",
+   "pinyin": "qíngshū",
+   "english": "love letter",
+   "hsk1": false
+  },
+  {
+   "id": "gift",
+   "text": "礼物",
+   "pinyin": "lǐwù",
+   "english": "gift",
+   "hsk1": false
+  },
+  {
+   "id": "champagne",
+   "text": "香槟",
+   "pinyin": "xiāngbīn",
+   "english": "champagne",
+   "hsk1": false
+  },
+  {
+   "id": "couple",
+   "text": "情侣",
+   "pinyin": "qínglǚ",
+   "english": "couple",
+   "hsk1": false
+  },
+  {
+   "id": "sunset",
+   "text": "日落",
+   "pinyin": "rìluò",
+   "english": "sunset",
+   "hsk1": false
+  },
+  {
+   "id": "perfume",
+   "text": "香水",
+   "pinyin": "xiāngshuǐ",
+   "english": "perfume",
+   "hsk1": false
+  },
+  {
+   "id": "teddy_bear",
+   "text": "泰迪熊",
+   "pinyin": "tàidíxióng",
+   "english": "teddy bear",
+   "hsk1": false
+  },
+  {
+   "id": "necklace",
+   "text": "项链",
+   "pinyin": "xiàngliàn",
+   "english": "necklace",
+   "hsk1": false
+  },
+  {
+   "id": "fireworks",
+   "text": "烟花",
+   "pinyin": "yānhuā",
+   "english": "fireworks",
+   "hsk1": false
+  },
+  {
+   "id": "picnic",
+   "text": "野餐",
+   "pinyin": "yěcān",
+   "english": "picnic",
+   "hsk1": false
+  },
+  {
+   "id": "steamed_bun",
+   "text": "包子",
+   "pinyin": "bāozi",
+   "english": "bao (steamed stuffed bun)",
+   "hsk1": true
+  },
+  {
+   "id": "singing",
+   "text": "唱",
+   "pinyin": "chàng",
+   "english": "sing",
+   "hsk1": true
+  },
+  {
+   "id": "eating",
+   "text": "吃",
+   "pinyin": "chī",
+   "english": "eat",
+   "hsk1": true
+  },
+  {
+   "id": "making_call",
+   "text": "打电话",
+   "pinyin": "dǎ diànhuà",
+   "english": "make a telephone call",
+   "hsk1": true
+  },
+  {
+   "id": "telephone",
+   "text": "电话",
+   "pinyin": "diànhuà",
+   "english": "telephone (landline)",
+   "hsk1": true
+  },
+  {
+   "id": "movie",
+   "text": "电影",
+   "pinyin": "diànyǐng",
+   "english": "movie",
+   "hsk1": true
+  },
+  {
+   "id": "cinema",
+   "text": "电影院",
+   "pinyin": "diànyǐngyuàn",
+   "english": "cinema",
+   "hsk1": true
+  },
+  {
+   "id": "reading",
+   "text": "读",
+   "pinyin": "dú",
+   "english": "read out",
+   "hsk1": true
+  },
+  {
+   "id": "happy",
+   "text": "高兴",
+   "pinyin": "gāoxìng",
+   "english": "happy",
+   "hsk1": true
+  },
+  {
+   "id": "drinking",
+   "text": "喝",
+   "pinyin": "hē",
+   "english": "drink",
+   "hsk1": true
+  },
+  {
+   "id": "cold",
+   "text": "冷",
+   "pinyin": "lěng",
+   "english": "cold",
+   "hsk1": true
+  },
+  {
+   "id": "selling",
+   "text": "卖",
+   "pinyin": "mài",
+   "english": "sell",
+   "hsk1": true
+  },
+  {
+   "id": "beautiful",
+   "text": "漂亮",
+   "pinyin": "piàoliang",
+   "english": "pretty",
+   "hsk1": true
+  },
+  {
+   "id": "bookstore",
+   "text": "书店",
+   "pinyin": "shūdiàn",
+   "english": "bookstore",
+   "hsk1": true
+  },
+  {
+   "id": "sleeping",
+   "text": "睡觉",
+   "pinyin": "shuìjiào",
+   "english": "go bed",
+   "hsk1": true
+  },
+  {
+   "id": "playing",
+   "text": "玩",
+   "pinyin": "wán",
+   "english": "play",
+   "hsk1": true
+  },
+  {
+   "id": "lunch",
+   "text": "午饭",
+   "pinyin": "wǔfàn",
+   "english": "lunch",
+   "hsk1": true
+  },
+  {
+   "id": "writing",
+   "text": "写",
+   "pinyin": "xiě",
+   "english": "write",
+   "hsk1": true
+  },
+  {
+   "id": "resting",
+   "text": "休息",
+   "pinyin": "xiūxi",
+   "english": "rest",
+   "hsk1": true
+  },
+  {
+   "id": "clothes",
+   "text": "衣服",
+   "pinyin": "yīfu",
+   "english": "clothes",
+   "hsk1": true
+  },
+  {
+   "id": "cooking",
+   "text": "做饭",
+   "pinyin": "zuò fàn",
+   "english": "prepare a meal",
+   "hsk1": true
+  },
+  {
+   "id": "room",
+   "text": "房间",
+   "pinyin": "fángjiān",
+   "english": "room",
+   "hsk1": true
+  },
+  {
+   "id": "mouth",
+   "text": "口",
+   "pinyin": "kǒu",
+   "english": "mouth",
+   "hsk1": true
+  },
+  {
+   "id": "fruit",
+   "text": "水果",
+   "pinyin": "shuǐguǒ",
+   "english": "fruit",
+   "hsk1": true
+  },
+  {
+   "id": "china",
+   "text": "中国",
+   "pinyin": "Zhōngguó",
+   "english": "China",
+   "hsk1": true
+  }
+ ]
+}

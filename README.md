@@ -4,7 +4,7 @@ Browser-based visual vocabulary matching games using **234 real-world stock phot
 
 ## Play Live
 - **All Languages Hub:** https://0xroshii.github.io/photo-market/
-- **Mandarin Snap (262 photos + dedicated 59-word HSK 1 shift, Pinyin + `zh-CN` voice):** https://0xroshii.github.io/photo-market/mandarin/
+- **Mandarin Snap (262 photos + dedicated 59-word HSK 1 shift, Pinyin + recorded `zh-CN` voices with slow replay):** https://0xroshii.github.io/photo-market/mandarin/
 - **Thai Snap (Romanized Thai + `th-TH` voice):** https://0xroshii.github.io/photo-market/thai/
 - **Greek Snap (Romanized Greek + `el-GR` voice):** https://0xroshii.github.io/photo-market/greek/
 - **Spanish Snap (Everyday Spanish + `es-MX` voice):** https://0xroshii.github.io/photo-market/spanish/
