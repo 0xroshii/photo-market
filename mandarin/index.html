@@ -207,6 +207,15 @@
   </div>
 </section>
 
+<script>
+(() => {
+  const end = document.getElementById('end');
+  new MutationObserver(() => {
+    if (end.hidden || window.parent === window) return;
+    try { window.parent.postMessage({ mandarinDone: 'photo-market' }, '*'); } catch (e) {}
+  }).observe(end, { attributes: true, attributeFilter: ['hidden'] });
+})();
+</script>
 <div id="toast" role="status" hidden=""></div>
 <div id="boot" class="card-screen"><div class="card small"><p id="bootMsg">Loading the photo stall…</p></div></div>
 
