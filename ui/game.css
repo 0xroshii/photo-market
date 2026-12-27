@@ -491,3 +491,109 @@ kbd { font-size: .8rem; padding: 2px 6px; border: 1px solid #ffffff6e; border-ra
   #cards.k-pick .tag { padding: 2px; min-height: 18dvh }
   .tag .nv { line-height: 1.07 }
 }
+
+/* Mandarin Snap — a mounted print on the setup sheet. */
+.mandarin .film-frame {
+  flex: none;
+  width: 44%;
+  background: var(--ink);
+  border-radius: 12px;
+  padding: 5px 12px;
+  position: relative;
+}
+.mandarin .film-frame::before, .mandarin .film-frame::after {
+  content: "";
+  position: absolute;
+  inset: 7px auto 7px 4px;
+  width: 4px;
+  background: linear-gradient(#f5e7c9 50%, transparent 50%) center / 100% 11px round;
+}
+.mandarin .film-frame::after { left: auto; right: 4px }
+.mandarin .print { width: 100%; display: block; border-radius: 3px }
+.mandarin .snap-title { display: flex; align-items: center; gap: 8px; margin-bottom: 6px }
+.mandarin .snap-title svg { color: var(--accent) }
+.mandarin .edition { margin: 0; font-size: clamp(1.85rem, 4.2vw, 2.45rem) }
+@media (max-width: 760px) {
+  .mandarin .intro { flex-direction: column; text-align: center; gap: 10px; margin: 8px 0 10px }
+  .mandarin .film-frame { width: min(100%, 480px) }
+  .mandarin .print { height: clamp(105px, 17dvh, 175px); object-position: 50% 39% }
+  .mandarin .snap-title { justify-content: center; margin-bottom: 4px }
+  .mandarin .sub { text-wrap: balance }
+  .mandarin .menu .row { margin-block: 8px 10px }
+  .mandarin .opt { margin-top: 10px }
+  .mandarin #mastery { margin-top: 14px; padding-top: 10px }
+}
+@media (max-width: 760px) and (max-height: 705px) {
+  .mandarin .intro { gap: 6px; margin: 4px 0 6px }
+  .mandarin .print { height: 14.5dvh }
+  .mandarin .sub, .mandarin .goal { font-size: .9rem; line-height: 1.28 }
+  .mandarin .lab { margin-bottom: 3px }
+}
+
+/* The lighting and counter trim stay entirely outside the answer cards. */
+.mandarin #sky { display: none }
+.mandarin #stage {
+  --stall: url("../mandarin/assets/stall-bg.webp");
+  background: linear-gradient(#092e3508, #082c364d 55%, #092a3333),
+              #103942 var(--stall) center 15% / cover no-repeat;
+}
+.mandarin #counter {
+  border-image: linear-gradient(#ffe39f, #e3ab57 35%, #975126 40%, #5b321c) 5;
+}
+.mandarin #cust { aspect-ratio: 1 }
+.mandarin #avatar.portrait {
+  border-radius: 50%;
+  background: #ffda84 url("../mandarin/assets/customers.webp") 0 0 / 300% 200% no-repeat;
+  box-shadow: 0 0 0 2px #ffdd96, 0 0 0 4px #543523, 0 5px 9px #061b22aa;
+}
+.mandarin #avatar.portrait > i { display: none }
+.mandarin #avatar.portrait .reaction {
+  position: absolute;
+  top: -6%;
+  right: -5%;
+  width: clamp(22px, 30%, 38px);
+  height: auto;
+  color: #ffdf87;
+}
+.mandarin #avatar[data-mood="meh"] .reaction { color: #ffb253 }
+.mandarin #avatar[data-mood="cross"] .reaction { color: #ff8d74 }
+.mandarin #avatar:not([data-mood="happy"]) .happy,
+.mandarin #avatar:not([data-mood="meh"]) .meh,
+.mandarin #avatar:not([data-mood="cross"]) .cross { display: none }
+.mandarin #patience { bottom: -19px; background: #0c232c; border-color: #ffedc594 }
+
+/* The game recreates the roll elements on every frame. Paint each with
+   the same inline SVG so no per-frame DOM replacement is needed. */
+.mandarin .roll {
+  width: 24px;
+  height: 26px;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  background: center / contain no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 26'%3E%3Cpath fill='%23ffc05c' d='M5 1h6v3H5zM2 4h12v19H2zM1 23h14v2H1z'/%3E%3Cpath fill='%23ffdf91' d='M1 3h14v2H1zM3 6h2v15H3z'/%3E%3Cpath fill='%23122630' d='M1 5h14v2H1zM1 20h14v3H1zM2 11h12v5H2z'/%3E%3Cpath fill='%23ffc05c' fill-rule='evenodd' d='M15 8h8v12h-8zM16 9h2v2h-2zM20 9h2v2h-2zM16 17h2v2h-2zM20 17h2v2h-2zM16 12h6v4h-6z'/%3E%3C/svg%3E");
+}
+.mandarin .roll:not(.on) { filter: grayscale(1); opacity: .35 }
+@media (max-width: 760px) {
+  /* Extend the quiet middle on tall screens without stretching the prints
+     or cropping the lanterns off the sides. */
+  .mandarin #stage {
+    background: linear-gradient(#103942 40%, #092a3326 85%) bottom / 100% 50vw no-repeat,
+                #103942 var(--stall) bottom / 100% auto no-repeat;
+  }
+  .mandarin #stage::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background: linear-gradient(#092e3508, #103942 66%), var(--stall) top / 100% auto no-repeat;
+    height: min(100%, 50vw);
+    mask-image: linear-gradient(black 55%, transparent);
+  }
+  .mandarin #cust { margin-right: 18px }
+  .mandarin #rolls { gap: 3px }
+  .mandarin .roll { width: 21px; height: 23px }
+}
+@media (max-height: 565px) and (min-width: 500px) {
+  .mandarin #cust { aspect-ratio: auto }
+  .mandarin #patience { bottom: -12px }
+}

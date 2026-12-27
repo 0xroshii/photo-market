@@ -48,6 +48,24 @@
   }).observe($('#cards'), {childList: true, subtree: true});
   if (coach.parentElement !== counter) counter.append(coach);
 
+  const mandarin = document.body.classList.contains('mandarin');
+  if (mandarin) {
+    // The embedded view restarts .arrive once per order. Keep its original
+    // customer until the entire 3 × 2 portrait sheet is available.
+    const avatar = $('#avatar');
+    const portraits = new Image();
+    portraits.onload = () => {
+      function showCustomer() {
+        const index = window.__GA__.state().orderNo % 6;
+        avatar.style.backgroundPosition = (index % 3) * 50 + '% ' + Math.floor(index / 3) * 100 + '%';
+      }
+      avatar.classList.add('portrait');
+      new MutationObserver(showCustomer).observe(avatar, {attributeFilter: ['class']});
+      if (avatar.classList.contains('arrive')) showCustomer();
+    };
+    portraits.src = 'assets/customers.webp';
+  }
+
   // Keep keyboard navigation inside the foreground sheet.
   const sheets = ['#copyBox', '#settings', '#paused', '#end', '#ready'].map($);
   let active;
@@ -79,6 +97,8 @@
   syncSheets();
 
   if ('serviceWorker' in navigator && location.protocol === 'https:') {
-    navigator.serviceWorker.register('../sw.js').catch(() => {});
+    navigator.serviceWorker.register('../sw.js').then(async () => {
+      if (mandarin) (await navigator.serviceWorker.ready).active.postMessage('cache-mandarin-art');
+    }).catch(() => {});
   }
 })();

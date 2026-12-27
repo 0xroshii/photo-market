@@ -61,7 +61,7 @@
 <link rel="stylesheet" href="../ui/game.css" onerror="document.querySelector('#standalone').media='all'">
 <script defer src="../ui/game.js"></script>
 </head>
-<body>
+<body class="mandarin">
 <div id="flash" aria-hidden="true"></div>
 
 
@@ -75,7 +75,15 @@
 
   <main id="stage">
     <section id="cust" data-ga-world-object="customer">
-      <div id="avatar" aria-hidden="true"><i class="hair"></i><i class="face"><b class="eye l"></b><b class="eye r"></b><b class="mouth"></b></i><i class="body"></i></div>
+      <div id="avatar" aria-hidden="true"><i class="hair"></i><i class="face"><b class="eye l"></b><b class="eye r"></b><b class="mouth"></b></i><i class="body"></i>
+        <svg class="reaction" viewBox="0 0 24 24" width="0" height="0" fill="none" stroke="#192f3a" stroke-width="2" stroke-linecap="round">
+          <circle cx="12" cy="12" r="11" fill="currentColor"/>
+          <path d="M8 9v1m8-1v1"/>
+          <path class="happy" d="M7.5 14q4.5 6 9 0"/>
+          <path class="meh" d="M8.5 15h7"/>
+          <path class="cross" d="M8 17q4-5 8 0M6 7l4 2m4 0 4-2"/>
+        </svg>
+      </div>
       <div id="patience" data-ga-meter="patience" role="img"><i></i></div>
     </section>
 
@@ -139,9 +147,21 @@
       <button id="menuSettings" type="button" data-i18n="settings.title"></button>
     </nav>
     <div class="intro">
-      <img class="print" style="max-width:100%" onerror="this.hidden=true" src="../ui/prints/mandarin.webp" width="655" height="258" alt="">
+      <div class="film-frame">
+        <img class="print" style="max-width:100%" onerror="this.parentElement.hidden=true" src="assets/mandarin-cover.webp" width="800" height="400" alt="">
+      </div>
       <div>
-        <h1 class="edition" id="edition"></h1>
+        <div class="snap-title">
+          <svg aria-hidden="true" viewBox="0 0 36 32" width="36" height="32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <circle cx="15" cy="17" r="13"/>
+            <path id="blade" d="M3 12H18"/>
+            <use href="#blade" transform="rotate(60 15 17)"/><use href="#blade" transform="rotate(120 15 17)"/>
+            <use href="#blade" transform="rotate(180 15 17)"/><use href="#blade" transform="rotate(240 15 17)"/>
+            <use href="#blade" transform="rotate(300 15 17)"/>
+            <path fill="currentColor" stroke="none" d="m30 0 1.3 4.7L36 6l-4.7 1.3L30 12l-1.3-4.7L24 6l4.7-1.3Z"/>
+          </svg>
+          <h1 class="edition" id="edition"></h1>
+        </div>
         <p class="sub" data-ga-copy="subtitle" id="subtitle"></p>
       </div>
     </div>

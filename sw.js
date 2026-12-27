@@ -1,4 +1,4 @@
-const CACHE = 'photo-market-v16';
+const CACHE = 'photo-market-v17';
 const languages = ['mandarin', 'thai', 'greek', 'spanish', 'french', 'russian', 'japanese', 'german', 'arabic', 'hawaiian', 'vietnamese', 'portuguese', 'english'];
 const SHELL = [
   './', './index.html', './manifest.webmanifest', './icon.png',
@@ -11,6 +11,20 @@ const SHELL = [
 
 self.addEventListener('install', (event) => {
   event.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting()));
+});
+
+// Only Mandarin sessions need these. A missing illustration should never
+// prevent the shared shell from installing for any language.
+const MANDARIN_ART = [
+  './mandarin/assets/mandarin-cover.webp',
+  './mandarin/assets/stall-bg.webp',
+  './mandarin/assets/customers.webp'
+];
+self.addEventListener('message', event => {
+  if (event.data !== 'cache-mandarin-art') return;
+  event.waitUntil(caches.open(CACHE).then(cache => Promise.all(MANDARIN_ART.map(async path => {
+    if (!await cache.match(path)) await cache.add(path);
+  }))));
 });
 
 self.addEventListener('activate', (event) => {
