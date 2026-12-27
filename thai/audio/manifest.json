@@ -1,0 +1,1419 @@
+{
+ "version": 1,
+ "base": "audio/",
+ "voices": {
+  "premwadee": "th-TH-PremwadeeNeural",
+  "niwat": "th-TH-NiwatNeural"
+ },
+ "rates": {
+  "normal": "+0%",
+  "slow": "-25%"
+ },
+ "files": "<base><voice>/<id>.mp3, slow: <base><voice>/<id>-slow.mp3",
+ "words": [
+  {
+   "id": "cat",
+   "text": "แมว",
+   "display": "maeo",
+   "english": "cat"
+  },
+  {
+   "id": "dog",
+   "text": "หมา",
+   "display": "mǎa",
+   "english": "dog"
+  },
+  {
+   "id": "bird",
+   "text": "นก",
+   "display": "nok",
+   "english": "bird"
+  },
+  {
+   "id": "frog",
+   "text": "กบ",
+   "display": "gop",
+   "english": "frog"
+  },
+  {
+   "id": "fish",
+   "text": "ปลา",
+   "display": "plaa",
+   "english": "fish"
+  },
+  {
+   "id": "horse",
+   "text": "ม้า",
+   "display": "máa",
+   "english": "horse"
+  },
+  {
+   "id": "cow",
+   "text": "วัว",
+   "display": "wua",
+   "english": "cow"
+  },
+  {
+   "id": "pig",
+   "text": "หมู",
+   "display": "moo",
+   "english": "pig"
+  },
+  {
+   "id": "chicken",
+   "text": "ไก่",
+   "display": "gai",
+   "english": "chicken"
+  },
+  {
+   "id": "duck",
+   "text": "เป็ด",
+   "display": "pet",
+   "english": "duck"
+  },
+  {
+   "id": "rabbit",
+   "text": "กระต่าย",
+   "display": "gra-taai",
+   "english": "rabbit"
+  },
+  {
+   "id": "bear",
+   "text": "หมี",
+   "display": "mee",
+   "english": "bear"
+  },
+  {
+   "id": "monkey",
+   "text": "ลิง",
+   "display": "ling",
+   "english": "monkey"
+  },
+  {
+   "id": "elephant",
+   "text": "ช้าง",
+   "display": "chaang",
+   "english": "elephant"
+  },
+  {
+   "id": "tiger",
+   "text": "เสือ",
+   "display": "suea",
+   "english": "tiger"
+  },
+  {
+   "id": "lion",
+   "text": "สิงโต",
+   "display": "sing-to",
+   "english": "lion"
+  },
+  {
+   "id": "panda",
+   "text": "แพนด้า",
+   "display": "paen-daa",
+   "english": "panda"
+  },
+  {
+   "id": "turtle",
+   "text": "เต่า",
+   "display": "tao",
+   "english": "turtle"
+  },
+  {
+   "id": "snake",
+   "text": "งู",
+   "display": "ngoo",
+   "english": "snake"
+  },
+  {
+   "id": "butterfly",
+   "text": "ผีเสื้อ",
+   "display": "pee-suea",
+   "english": "butterfly"
+  },
+  {
+   "id": "bee",
+   "text": "ผึ้ง",
+   "display": "pueng",
+   "english": "bee"
+  },
+  {
+   "id": "spider",
+   "text": "แมงมุม",
+   "display": "maeng-mum",
+   "english": "spider"
+  },
+  {
+   "id": "shark",
+   "text": "ฉลาม",
+   "display": "cha-laam",
+   "english": "shark"
+  },
+  {
+   "id": "whale",
+   "text": "วาฬ",
+   "display": "waan",
+   "english": "whale"
+  },
+  {
+   "id": "dolphin",
+   "text": "โลมา",
+   "display": "lo-maa",
+   "english": "dolphin"
+  },
+  {
+   "id": "mouse",
+   "text": "หนู",
+   "display": "noo",
+   "english": "mouse"
+  },
+  {
+   "id": "sheep",
+   "text": "แกะ",
+   "display": "gae",
+   "english": "sheep"
+  },
+  {
+   "id": "goat",
+   "text": "แพะ",
+   "display": "pae",
+   "english": "goat"
+  },
+  {
+   "id": "deer",
+   "text": "กวาง",
+   "display": "gwaang",
+   "english": "deer"
+  },
+  {
+   "id": "fox",
+   "text": "หมาจิ้งจอก",
+   "display": "maa jing-jok",
+   "english": "fox"
+  },
+  {
+   "id": "water",
+   "text": "น้ำ",
+   "display": "naam",
+   "english": "water"
+  },
+  {
+   "id": "tea",
+   "text": "ชา",
+   "display": "chaa",
+   "english": "tea"
+  },
+  {
+   "id": "milk_tea",
+   "text": "ชานม",
+   "display": "chaa nom",
+   "english": "milk tea"
+  },
+  {
+   "id": "green_tea",
+   "text": "ชาเขียว",
+   "display": "chaa kiao",
+   "english": "green tea"
+  },
+  {
+   "id": "beer",
+   "text": "เบียร์",
+   "display": "bia",
+   "english": "beer"
+  },
+  {
+   "id": "soda",
+   "text": "น้ำอัดลม",
+   "display": "naam at-lom",
+   "english": "soda"
+  },
+  {
+   "id": "cola",
+   "text": "โคล่า",
+   "display": "kho-laa",
+   "english": "cola"
+  },
+  {
+   "id": "rice",
+   "text": "ข้าว",
+   "display": "khao",
+   "english": "rice"
+  },
+  {
+   "id": "chocolate",
+   "text": "ช็อกโกแลต",
+   "display": "chok-go-laet",
+   "english": "chocolate"
+  },
+  {
+   "id": "ice_cream",
+   "text": "ไอติม",
+   "display": "ai-tim",
+   "english": "ice cream"
+  },
+  {
+   "id": "coffee",
+   "text": "กาแฟ",
+   "display": "gaa-fae",
+   "english": "coffee"
+  },
+  {
+   "id": "milk",
+   "text": "นม",
+   "display": "nom",
+   "english": "milk"
+  },
+  {
+   "id": "juice",
+   "text": "น้ำผลไม้",
+   "display": "naam pon-la-mai",
+   "english": "juice"
+  },
+  {
+   "id": "wine",
+   "text": "ไวน์",
+   "display": "wai",
+   "english": "red wine"
+  },
+  {
+   "id": "ice",
+   "text": "น้ำแข็ง",
+   "display": "naam kaeng",
+   "english": "ice"
+  },
+  {
+   "id": "apple",
+   "text": "แอปเปิ้ล",
+   "display": "aep-poen",
+   "english": "apple"
+  },
+  {
+   "id": "banana",
+   "text": "กล้วย",
+   "display": "gluay",
+   "english": "banana"
+  },
+  {
+   "id": "orange",
+   "text": "ส้ม",
+   "display": "som",
+   "english": "orange"
+  },
+  {
+   "id": "strawberry",
+   "text": "สตรอว์เบอร์รี",
+   "display": "sa-traw-ber-ree",
+   "english": "strawberry"
+  },
+  {
+   "id": "watermelon",
+   "text": "แตงโม",
+   "display": "taeng-mo",
+   "english": "watermelon"
+  },
+  {
+   "id": "grape",
+   "text": "องุ่น",
+   "display": "a-ngun",
+   "english": "grape"
+  },
+  {
+   "id": "mango",
+   "text": "มะม่วง",
+   "display": "ma-muang",
+   "english": "mango"
+  },
+  {
+   "id": "pineapple",
+   "text": "สับปะรด",
+   "display": "sap-pa-rot",
+   "english": "pineapple"
+  },
+  {
+   "id": "coconut",
+   "text": "มะพร้าว",
+   "display": "ma-praao",
+   "english": "coconut"
+  },
+  {
+   "id": "lemon",
+   "text": "มะนาว",
+   "display": "ma-naao",
+   "english": "lemon"
+  },
+  {
+   "id": "egg",
+   "text": "ไข่",
+   "display": "khai",
+   "english": "egg"
+  },
+  {
+   "id": "bread",
+   "text": "ขนมปัง",
+   "display": "kha-nom pang",
+   "english": "bread"
+  },
+  {
+   "id": "noodles",
+   "text": "ก๋วยเตี๋ยว",
+   "display": "guay-tiao",
+   "english": "noodles"
+  },
+  {
+   "id": "soup",
+   "text": "ซุป",
+   "display": "sup",
+   "english": "soup"
+  },
+  {
+   "id": "dumplings",
+   "text": "เกี๊ยว",
+   "display": "giao",
+   "english": "dumplings"
+  },
+  {
+   "id": "steak",
+   "text": "สเต๊ก",
+   "display": "sa-tek",
+   "english": "steak"
+  },
+  {
+   "id": "pizza",
+   "text": "พิซซ่า",
+   "display": "pit-saa",
+   "english": "pizza"
+  },
+  {
+   "id": "burger",
+   "text": "เบอร์เกอร์",
+   "display": "ber-ger",
+   "english": "burger"
+  },
+  {
+   "id": "cake",
+   "text": "เค้ก",
+   "display": "khek",
+   "english": "cake"
+  },
+  {
+   "id": "tomato",
+   "text": "มะเขือเทศ",
+   "display": "ma-khuea thet",
+   "english": "tomato"
+  },
+  {
+   "id": "potato",
+   "text": "มันฝรั่ง",
+   "display": "man fa-rang",
+   "english": "potato"
+  },
+  {
+   "id": "airplane",
+   "text": "เครื่องบิน",
+   "display": "krueang-bin",
+   "english": "airplane"
+  },
+  {
+   "id": "car",
+   "text": "รถยนต์",
+   "display": "rot-yon",
+   "english": "car"
+  },
+  {
+   "id": "motorcycle",
+   "text": "มอเตอร์ไซค์",
+   "display": "mor-ter-sai",
+   "english": "motorcycle"
+  },
+  {
+   "id": "gasoline",
+   "text": "น้ำมัน",
+   "display": "naam-man",
+   "english": "gasoline"
+  },
+  {
+   "id": "bicycle",
+   "text": "จักรยาน",
+   "display": "jak-gra-yaan",
+   "english": "bicycle"
+  },
+  {
+   "id": "bus",
+   "text": "รถเมล์",
+   "display": "rot-me",
+   "english": "bus"
+  },
+  {
+   "id": "taxi",
+   "text": "แท็กซี่",
+   "display": "taek-see",
+   "english": "taxi"
+  },
+  {
+   "id": "train",
+   "text": "รถไฟ",
+   "display": "rot-fai",
+   "english": "train"
+  },
+  {
+   "id": "subway",
+   "text": "รถไฟใต้ดิน",
+   "display": "rot-fai tai-din",
+   "english": "subway"
+  },
+  {
+   "id": "boat",
+   "text": "เรือ",
+   "display": "ruea",
+   "english": "boat"
+  },
+  {
+   "id": "rocket",
+   "text": "จรวด",
+   "display": "ja-ruat",
+   "english": "rocket"
+  },
+  {
+   "id": "truck",
+   "text": "รถบรรทุก",
+   "display": "rot ban-tuk",
+   "english": "truck"
+  },
+  {
+   "id": "helicopter",
+   "text": "เฮลิคอปเตอร์",
+   "display": "he-li-kop-ter",
+   "english": "helicopter"
+  },
+  {
+   "id": "ambulance",
+   "text": "รถพยาบาล",
+   "display": "rot pa-yaa-baan",
+   "english": "ambulance"
+  },
+  {
+   "id": "police_car",
+   "text": "รถตำรวจ",
+   "display": "rot tam-ruat",
+   "english": "police car"
+  },
+  {
+   "id": "fire_truck",
+   "text": "รถดับเพลิง",
+   "display": "rot dap-ploeng",
+   "english": "fire truck"
+  },
+  {
+   "id": "traffic_light",
+   "text": "ไฟจราจร",
+   "display": "fai ja-raa-jon",
+   "english": "traffic light"
+  },
+  {
+   "id": "bridge",
+   "text": "สะพาน",
+   "display": "sa-paan",
+   "english": "bridge"
+  },
+  {
+   "id": "road",
+   "text": "ถนน",
+   "display": "ta-non",
+   "english": "road"
+  },
+  {
+   "id": "airport",
+   "text": "สนามบิน",
+   "display": "sa-naam-bin",
+   "english": "airport"
+  },
+  {
+   "id": "boy",
+   "text": "เด็กผู้ชาย",
+   "display": "dek poo-chaai",
+   "english": "boy"
+  },
+  {
+   "id": "girl",
+   "text": "เด็กผู้หญิง",
+   "display": "dek poo-ying",
+   "english": "girl"
+  },
+  {
+   "id": "man",
+   "text": "ผู้ชาย",
+   "display": "poo-chaai",
+   "english": "man"
+  },
+  {
+   "id": "woman",
+   "text": "ผู้หญิง",
+   "display": "poo-ying",
+   "english": "woman"
+  },
+  {
+   "id": "baby",
+   "text": "ทารก",
+   "display": "taa-rok",
+   "english": "baby"
+  },
+  {
+   "id": "grandpa",
+   "text": "คุณตา",
+   "display": "khun taa",
+   "english": "grandpa"
+  },
+  {
+   "id": "grandma",
+   "text": "คุณยาย",
+   "display": "khun yaai",
+   "english": "grandma"
+  },
+  {
+   "id": "dad",
+   "text": "พ่อ",
+   "display": "por",
+   "english": "dad"
+  },
+  {
+   "id": "mom",
+   "text": "แม่",
+   "display": "mae",
+   "english": "mom"
+  },
+  {
+   "id": "family",
+   "text": "ครอบครัว",
+   "display": "krop-krua",
+   "english": "family"
+  },
+  {
+   "id": "friends",
+   "text": "เพื่อน",
+   "display": "puean",
+   "english": "friends"
+  },
+  {
+   "id": "doctor",
+   "text": "หมอ",
+   "display": "mor",
+   "english": "doctor"
+  },
+  {
+   "id": "nurse",
+   "text": "พยาบาล",
+   "display": "pa-yaa-baan",
+   "english": "nurse"
+  },
+  {
+   "id": "teacher",
+   "text": "ครู",
+   "display": "kroo",
+   "english": "teacher"
+  },
+  {
+   "id": "police_officer",
+   "text": "ตำรวจ",
+   "display": "tam-ruat",
+   "english": "police officer"
+  },
+  {
+   "id": "chef",
+   "text": "พ่อครัว",
+   "display": "por-krua",
+   "english": "chef"
+  },
+  {
+   "id": "student",
+   "text": "นักเรียน",
+   "display": "nak-rian",
+   "english": "student"
+  },
+  {
+   "id": "firefighter",
+   "text": "นักดับเพลิง",
+   "display": "nak dap-ploeng",
+   "english": "firefighter"
+  },
+  {
+   "id": "house",
+   "text": "บ้าน",
+   "display": "baan",
+   "english": "house"
+  },
+  {
+   "id": "hotel",
+   "text": "โรงแรม",
+   "display": "rong-raem",
+   "english": "hotel"
+  },
+  {
+   "id": "restaurant",
+   "text": "ร้านอาหาร",
+   "display": "raan aa-haan",
+   "english": "restaurant"
+  },
+  {
+   "id": "cafe",
+   "text": "ร้านกาแฟ",
+   "display": "raan gaa-fae",
+   "english": "cafe"
+  },
+  {
+   "id": "supermarket",
+   "text": "ซูเปอร์มาร์เก็ต",
+   "display": "sup-per-maa-ket",
+   "english": "supermarket"
+  },
+  {
+   "id": "hospital",
+   "text": "โรงพยาบาล",
+   "display": "rong pa-yaa-baan",
+   "english": "hospital"
+  },
+  {
+   "id": "school",
+   "text": "โรงเรียน",
+   "display": "rong-rian",
+   "english": "school"
+  },
+  {
+   "id": "bank",
+   "text": "ธนาคาร",
+   "display": "ta-naa-kaan",
+   "english": "bank"
+  },
+  {
+   "id": "park",
+   "text": "สวนสาธารณะ",
+   "display": "suan saa-taa-ra-na",
+   "english": "park"
+  },
+  {
+   "id": "gym",
+   "text": "ฟิตเนส",
+   "display": "fit-net",
+   "english": "gym"
+  },
+  {
+   "id": "beach",
+   "text": "ชายหาด",
+   "display": "chaai-haat",
+   "english": "beach"
+  },
+  {
+   "id": "ocean",
+   "text": "ทะเล",
+   "display": "ta-le",
+   "english": "ocean"
+  },
+  {
+   "id": "island",
+   "text": "เกาะ",
+   "display": "goh",
+   "english": "island"
+  },
+  {
+   "id": "mountain",
+   "text": "ภูเขา",
+   "display": "poo-khao",
+   "english": "mountain"
+  },
+  {
+   "id": "river",
+   "text": "แม่น้ำ",
+   "display": "mae-naam",
+   "english": "river"
+  },
+  {
+   "id": "lake",
+   "text": "ทะเลสาบ",
+   "display": "ta-le-saap",
+   "english": "lake"
+  },
+  {
+   "id": "forest",
+   "text": "ป่า",
+   "display": "paa",
+   "english": "forest"
+  },
+  {
+   "id": "tree",
+   "text": "ต้นไม้",
+   "display": "ton-mai",
+   "english": "tree"
+  },
+  {
+   "id": "flower",
+   "text": "ดอกไม้",
+   "display": "dok-mai",
+   "english": "flower"
+  },
+  {
+   "id": "grass",
+   "text": "หญ้า",
+   "display": "yaa",
+   "english": "grass"
+  },
+  {
+   "id": "sun",
+   "text": "พระอาทิตย์",
+   "display": "pra aa-tit",
+   "english": "sun"
+  },
+  {
+   "id": "moon",
+   "text": "พระจันทร์",
+   "display": "pra jan",
+   "english": "moon"
+  },
+  {
+   "id": "star",
+   "text": "ดาว",
+   "display": "daao",
+   "english": "star"
+  },
+  {
+   "id": "cloud",
+   "text": "เมฆ",
+   "display": "mek",
+   "english": "cloud"
+  },
+  {
+   "id": "rain",
+   "text": "ฝน",
+   "display": "fon",
+   "english": "rain"
+  },
+  {
+   "id": "snow",
+   "text": "หิมะ",
+   "display": "hi-ma",
+   "english": "snow"
+  },
+  {
+   "id": "fire",
+   "text": "ไฟ",
+   "display": "fai",
+   "english": "fire"
+  },
+  {
+   "id": "rainbow",
+   "text": "รุ้งกินน้ำ",
+   "display": "rung gin naam",
+   "english": "rainbow"
+  },
+  {
+   "id": "phone",
+   "text": "โทรศัพท์",
+   "display": "to-ra-sap",
+   "english": "phone"
+  },
+  {
+   "id": "laptop",
+   "text": "โน้ตบุ๊ก",
+   "display": "not-buk",
+   "english": "laptop"
+  },
+  {
+   "id": "camera",
+   "text": "กล้อง",
+   "display": "glong",
+   "english": "camera"
+  },
+  {
+   "id": "tv",
+   "text": "ทีวี",
+   "display": "tee-wee",
+   "english": "TV"
+  },
+  {
+   "id": "headphones",
+   "text": "หูฟัง",
+   "display": "hoo-fang",
+   "english": "headphones"
+  },
+  {
+   "id": "book",
+   "text": "หนังสือ",
+   "display": "nang-sue",
+   "english": "book"
+  },
+  {
+   "id": "pen",
+   "text": "ปากกา",
+   "display": "paak-gaa",
+   "english": "pen"
+  },
+  {
+   "id": "backpack",
+   "text": "กระเป๋าเป้",
+   "display": "gra-pao pe",
+   "english": "backpack"
+  },
+  {
+   "id": "wallet",
+   "text": "กระเป๋าสตางค์",
+   "display": "gra-pao sa-taang",
+   "english": "wallet"
+  },
+  {
+   "id": "money",
+   "text": "เงิน",
+   "display": "ngoen",
+   "english": "money"
+  },
+  {
+   "id": "passport",
+   "text": "พาสปอร์ต",
+   "display": "paat-sa-port",
+   "english": "passport"
+  },
+  {
+   "id": "key",
+   "text": "กุญแจ",
+   "display": "gun-jae",
+   "english": "key"
+  },
+  {
+   "id": "watch",
+   "text": "นาฬิกา",
+   "display": "naa-li-gaa",
+   "english": "watch"
+  },
+  {
+   "id": "glasses",
+   "text": "แว่นตา",
+   "display": "waen-taa",
+   "english": "glasses"
+  },
+  {
+   "id": "sunglasses",
+   "text": "แว่นกันแดด",
+   "display": "waen gan-daet",
+   "english": "sunglasses"
+  },
+  {
+   "id": "cup",
+   "text": "แก้ว",
+   "display": "gaeo",
+   "english": "cup"
+  },
+  {
+   "id": "bottle",
+   "text": "ขวด",
+   "display": "khuat",
+   "english": "bottle"
+  },
+  {
+   "id": "bowl",
+   "text": "ชาม",
+   "display": "chaam",
+   "english": "bowl"
+  },
+  {
+   "id": "plate",
+   "text": "จาน",
+   "display": "jaan",
+   "english": "plate"
+  },
+  {
+   "id": "spoon",
+   "text": "ช้อน",
+   "display": "chon",
+   "english": "spoon"
+  },
+  {
+   "id": "fork",
+   "text": "ส้อม",
+   "display": "sôm",
+   "english": "fork"
+  },
+  {
+   "id": "knife",
+   "text": "มีด",
+   "display": "meet",
+   "english": "knife"
+  },
+  {
+   "id": "chopsticks",
+   "text": "ตะเกียบ",
+   "display": "ta-giap",
+   "english": "chopsticks"
+  },
+  {
+   "id": "table",
+   "text": "โต๊ะ",
+   "display": "toh",
+   "english": "table"
+  },
+  {
+   "id": "chair",
+   "text": "เก้าอี้",
+   "display": "gao-ee",
+   "english": "chair"
+  },
+  {
+   "id": "bed",
+   "text": "เตียง",
+   "display": "tiang",
+   "english": "bed"
+  },
+  {
+   "id": "door",
+   "text": "ประตู",
+   "display": "pra-too",
+   "english": "door"
+  },
+  {
+   "id": "window",
+   "text": "หน้าต่าง",
+   "display": "naa-taang",
+   "english": "window"
+  },
+  {
+   "id": "lamp",
+   "text": "โคมไฟ",
+   "display": "khom-fai",
+   "english": "lamp"
+  },
+  {
+   "id": "umbrella",
+   "text": "ร่ม",
+   "display": "rom",
+   "english": "umbrella"
+  },
+  {
+   "id": "shirt",
+   "text": "เสื้อเชิ้ต",
+   "display": "suea choet",
+   "english": "shirt"
+  },
+  {
+   "id": "tshirt",
+   "text": "เสื้อยืด",
+   "display": "suea yuet",
+   "english": "t-shirt"
+  },
+  {
+   "id": "pants",
+   "text": "กางเกง",
+   "display": "gaang-geng",
+   "english": "pants"
+  },
+  {
+   "id": "shorts",
+   "text": "กางเกงขาสั้น",
+   "display": "gaang-geng khaa-san",
+   "english": "shorts"
+  },
+  {
+   "id": "dress",
+   "text": "ชุดกระโปรง",
+   "display": "chut gra-prong",
+   "english": "dress"
+  },
+  {
+   "id": "jacket",
+   "text": "เสื้อแจ็คเก็ต",
+   "display": "suea jaek-ket",
+   "english": "jacket"
+  },
+  {
+   "id": "hat",
+   "text": "หมวก",
+   "display": "muak",
+   "english": "hat"
+  },
+  {
+   "id": "shoes",
+   "text": "รองเท้า",
+   "display": "rong-tao",
+   "english": "shoes"
+  },
+  {
+   "id": "socks",
+   "text": "ถุงเท้า",
+   "display": "tung-tao",
+   "english": "socks"
+  },
+  {
+   "id": "towel",
+   "text": "ผ้าเช็ดตัว",
+   "display": "paa chet tua",
+   "english": "towel"
+  },
+  {
+   "id": "toothbrush",
+   "text": "แปรงสีฟัน",
+   "display": "praeng see-fan",
+   "english": "toothbrush"
+  },
+  {
+   "id": "soap",
+   "text": "สบู่",
+   "display": "sa-boo",
+   "english": "soap"
+  },
+  {
+   "id": "mirror",
+   "text": "กระจก",
+   "display": "gra-jok",
+   "english": "mirror"
+  },
+  {
+   "id": "clock",
+   "text": "นาฬิกาแขวน",
+   "display": "naa-li-gaa kwaen",
+   "english": "clock"
+  },
+  {
+   "id": "pillow",
+   "text": "หมอน",
+   "display": "mon",
+   "english": "pillow"
+  },
+  {
+   "id": "scissors",
+   "text": "กรรไกร",
+   "display": "gan-grai",
+   "english": "scissors"
+  },
+  {
+   "id": "suitcase",
+   "text": "กระเป๋าเดินทาง",
+   "display": "gra-pao doen-taang",
+   "english": "suitcase"
+  },
+  {
+   "id": "guitar",
+   "text": "กีตาร์",
+   "display": "gee-taa",
+   "english": "guitar"
+  },
+  {
+   "id": "robot",
+   "text": "หุ่นยนต์",
+   "display": "hun-yon",
+   "english": "robot"
+  },
+  {
+   "id": "microchip",
+   "text": "ไมโครชิป",
+   "display": "mai-khro-chip",
+   "english": "microchip"
+  },
+  {
+   "id": "server",
+   "text": "เซิร์ฟเวอร์",
+   "display": "soe-woe",
+   "english": "server"
+  },
+  {
+   "id": "keyboard",
+   "text": "แป้นพิมพ์",
+   "display": "paen-phim",
+   "english": "keyboard"
+  },
+  {
+   "id": "computer_mouse",
+   "text": "เมาส์",
+   "display": "mao",
+   "english": "computer mouse"
+  },
+  {
+   "id": "monitor",
+   "text": "จอภาพ",
+   "display": "jo-phap",
+   "english": "monitor"
+  },
+  {
+   "id": "drone",
+   "text": "โดรน",
+   "display": "dron",
+   "english": "drone"
+  },
+  {
+   "id": "vr_headset",
+   "text": "แว่นวีอาร์",
+   "display": "waen wee-aa",
+   "english": "VR headset"
+  },
+  {
+   "id": "code",
+   "text": "โค้ด",
+   "display": "khot",
+   "english": "code"
+  },
+  {
+   "id": "circuit_board",
+   "text": "แผงวงจร",
+   "display": "phaeng wong-jon",
+   "english": "circuit board"
+  },
+  {
+   "id": "battery",
+   "text": "แบตเตอรี่",
+   "display": "baet-toe-ri",
+   "english": "battery"
+  },
+  {
+   "id": "charger",
+   "text": "ที่ชาร์จ",
+   "display": "thi-chat",
+   "english": "charger"
+  },
+  {
+   "id": "solar_panel",
+   "text": "แผงโซลาร์เซลล์",
+   "display": "phaeng so-la-sen",
+   "english": "solar panel"
+  },
+  {
+   "id": "satellite",
+   "text": "ดาวเทียม",
+   "display": "dao-thiam",
+   "english": "satellite"
+  },
+  {
+   "id": "speaker",
+   "text": "ลำโพง",
+   "display": "lam-phong",
+   "english": "speaker"
+  },
+  {
+   "id": "printer",
+   "text": "เครื่องพิมพ์",
+   "display": "khrueang-phim",
+   "english": "printer"
+  },
+  {
+   "id": "tablet",
+   "text": "แท็บเล็ต",
+   "display": "thaep-let",
+   "english": "tablet"
+  },
+  {
+   "id": "usb_drive",
+   "text": "แฟลชไดรฟ์",
+   "display": "faet-dai",
+   "english": "USB drive"
+  },
+  {
+   "id": "stock_chart",
+   "text": "กราฟหุ้น",
+   "display": "krap-hun",
+   "english": "stock chart"
+  },
+  {
+   "id": "gold",
+   "text": "ทองคำ",
+   "display": "thong-kham",
+   "english": "gold"
+  },
+  {
+   "id": "coin",
+   "text": "เหรียญ",
+   "display": "rian",
+   "english": "coin"
+  },
+  {
+   "id": "credit_card",
+   "text": "บัตรเครดิต",
+   "display": "bat khre-dit",
+   "english": "credit card"
+  },
+  {
+   "id": "atm",
+   "text": "ตู้เอทีเอ็ม",
+   "display": "tu e-thi-em",
+   "english": "ATM"
+  },
+  {
+   "id": "safe",
+   "text": "ตู้เซฟ",
+   "display": "tu-sep",
+   "english": "safe"
+  },
+  {
+   "id": "calculator",
+   "text": "เครื่องคิดเลข",
+   "display": "khrueang khit-lek",
+   "english": "calculator"
+  },
+  {
+   "id": "receipt",
+   "text": "ใบเสร็จ",
+   "display": "bai-set",
+   "english": "receipt"
+  },
+  {
+   "id": "contract",
+   "text": "สัญญา",
+   "display": "san-ya",
+   "english": "contract"
+  },
+  {
+   "id": "piggy_bank",
+   "text": "กระปุกออมสิน",
+   "display": "kra-puk om-sin",
+   "english": "piggy bank"
+  },
+  {
+   "id": "diamond",
+   "text": "เพชร",
+   "display": "phet",
+   "english": "diamond"
+  },
+  {
+   "id": "silver",
+   "text": "โลหะเงิน",
+   "display": "lo-ha ngoen",
+   "english": "silver"
+  },
+  {
+   "id": "bitcoin",
+   "text": "บิตคอยน์",
+   "display": "bit-khoi",
+   "english": "bitcoin"
+  },
+  {
+   "id": "briefcase",
+   "text": "กระเป๋าเอกสาร",
+   "display": "kra-pao ek-ka-san",
+   "english": "briefcase"
+  },
+  {
+   "id": "stock_exchange",
+   "text": "ตลาดหุ้น",
+   "display": "ta-lat-hun",
+   "english": "stock exchange"
+  },
+  {
+   "id": "cash_register",
+   "text": "เครื่องเก็บเงิน",
+   "display": "khrueang kep-ngoen",
+   "english": "cash register"
+  },
+  {
+   "id": "real_estate",
+   "text": "อสังหา",
+   "display": "a-sang-ha",
+   "english": "real estate"
+  },
+  {
+   "id": "checkbook",
+   "text": "สมุดเช็ค",
+   "display": "samut-chek",
+   "english": "checkbook"
+  },
+  {
+   "id": "heart",
+   "text": "หัวใจ",
+   "display": "hua-jai",
+   "english": "heart"
+  },
+  {
+   "id": "rose",
+   "text": "กุหลาบ",
+   "display": "ku-lap",
+   "english": "rose"
+  },
+  {
+   "id": "bouquet",
+   "text": "ช่อดอกไม้",
+   "display": "cho dok-mai",
+   "english": "bouquet"
+  },
+  {
+   "id": "ring",
+   "text": "แหวน",
+   "display": "waen",
+   "english": "ring"
+  },
+  {
+   "id": "kiss",
+   "text": "จูบ",
+   "display": "jup",
+   "english": "kiss"
+  },
+  {
+   "id": "hug",
+   "text": "กอด",
+   "display": "kot",
+   "english": "hug"
+  },
+  {
+   "id": "wedding",
+   "text": "งานแต่งงาน",
+   "display": "ngan taeng-ngan",
+   "english": "wedding"
+  },
+  {
+   "id": "candle",
+   "text": "เทียน",
+   "display": "thian",
+   "english": "candle"
+  },
+  {
+   "id": "love_letter",
+   "text": "จดหมายรัก",
+   "display": "jot-mai rak",
+   "english": "love letter"
+  },
+  {
+   "id": "gift",
+   "text": "ของขวัญ",
+   "display": "khong-khwan",
+   "english": "gift"
+  },
+  {
+   "id": "champagne",
+   "text": "แชมเปญ",
+   "display": "chaem-pen",
+   "english": "champagne"
+  },
+  {
+   "id": "couple",
+   "text": "คู่รัก",
+   "display": "khu-rak",
+   "english": "couple"
+  },
+  {
+   "id": "sunset",
+   "text": "พระอาทิตย์ตก",
+   "display": "phra-a-thit tok",
+   "english": "sunset"
+  },
+  {
+   "id": "perfume",
+   "text": "น้ำหอม",
+   "display": "nam-hom",
+   "english": "perfume"
+  },
+  {
+   "id": "teddy_bear",
+   "text": "ตุ๊กตาหมี",
+   "display": "tuk-ka-ta mi",
+   "english": "teddy bear"
+  },
+  {
+   "id": "necklace",
+   "text": "สร้อยคอ",
+   "display": "soi-kho",
+   "english": "necklace"
+  },
+  {
+   "id": "fireworks",
+   "text": "พลุ",
+   "display": "phlu",
+   "english": "fireworks"
+  },
+  {
+   "id": "picnic",
+   "text": "ปิกนิก",
+   "display": "pik-nik",
+   "english": "picnic"
+  }
+ ]
+}

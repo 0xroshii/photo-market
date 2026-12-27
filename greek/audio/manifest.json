@@ -1,0 +1,1419 @@
+{
+ "version": 1,
+ "base": "audio/",
+ "voices": {
+  "athina": "el-GR-AthinaNeural",
+  "nestoras": "el-GR-NestorasNeural"
+ },
+ "rates": {
+  "normal": "+0%",
+  "slow": "-25%"
+ },
+ "files": "<base><voice>/<id>.mp3, slow: <base><voice>/<id>-slow.mp3",
+ "words": [
+  {
+   "id": "cat",
+   "text": "γάτα",
+   "display": "gáta",
+   "english": "cat"
+  },
+  {
+   "id": "dog",
+   "text": "σκύλος",
+   "display": "skílos",
+   "english": "dog"
+  },
+  {
+   "id": "bird",
+   "text": "πουλί",
+   "display": "poulí",
+   "english": "bird"
+  },
+  {
+   "id": "frog",
+   "text": "βάτραχος",
+   "display": "vátrahos",
+   "english": "frog"
+  },
+  {
+   "id": "fish",
+   "text": "ψάρι",
+   "display": "psári",
+   "english": "fish"
+  },
+  {
+   "id": "horse",
+   "text": "άλογο",
+   "display": "álogo",
+   "english": "horse"
+  },
+  {
+   "id": "cow",
+   "text": "αγελάδα",
+   "display": "ageláda",
+   "english": "cow"
+  },
+  {
+   "id": "pig",
+   "text": "γουρούνι",
+   "display": "gouroúni",
+   "english": "pig"
+  },
+  {
+   "id": "chicken",
+   "text": "κότα",
+   "display": "kóta",
+   "english": "chicken"
+  },
+  {
+   "id": "duck",
+   "text": "πάπια",
+   "display": "pápia",
+   "english": "duck"
+  },
+  {
+   "id": "rabbit",
+   "text": "κουνέλι",
+   "display": "kounéli",
+   "english": "rabbit"
+  },
+  {
+   "id": "bear",
+   "text": "αρκούδα",
+   "display": "arkoúda",
+   "english": "bear"
+  },
+  {
+   "id": "monkey",
+   "text": "μαϊμού",
+   "display": "maimoú",
+   "english": "monkey"
+  },
+  {
+   "id": "elephant",
+   "text": "ελέφαντας",
+   "display": "eléfantas",
+   "english": "elephant"
+  },
+  {
+   "id": "tiger",
+   "text": "τίγρης",
+   "display": "tígris",
+   "english": "tiger"
+  },
+  {
+   "id": "lion",
+   "text": "λιοντάρι",
+   "display": "liontári",
+   "english": "lion"
+  },
+  {
+   "id": "panda",
+   "text": "πάντα",
+   "display": "pánta",
+   "english": "panda"
+  },
+  {
+   "id": "turtle",
+   "text": "χελώνα",
+   "display": "helóna",
+   "english": "turtle"
+  },
+  {
+   "id": "snake",
+   "text": "φίδι",
+   "display": "fídi",
+   "english": "snake"
+  },
+  {
+   "id": "butterfly",
+   "text": "πεταλούδα",
+   "display": "petaloúda",
+   "english": "butterfly"
+  },
+  {
+   "id": "bee",
+   "text": "μέλισσα",
+   "display": "mélissa",
+   "english": "bee"
+  },
+  {
+   "id": "spider",
+   "text": "αράχνη",
+   "display": "aráhni",
+   "english": "spider"
+  },
+  {
+   "id": "shark",
+   "text": "καρχαρίας",
+   "display": "karharías",
+   "english": "shark"
+  },
+  {
+   "id": "whale",
+   "text": "φάλαινα",
+   "display": "fálaina",
+   "english": "whale"
+  },
+  {
+   "id": "dolphin",
+   "text": "δελφίνι",
+   "display": "delfíni",
+   "english": "dolphin"
+  },
+  {
+   "id": "mouse",
+   "text": "ποντίκι",
+   "display": "pontíki",
+   "english": "mouse"
+  },
+  {
+   "id": "sheep",
+   "text": "πρόβατο",
+   "display": "próvato",
+   "english": "sheep"
+  },
+  {
+   "id": "goat",
+   "text": "κατσίκα",
+   "display": "katsíka",
+   "english": "goat"
+  },
+  {
+   "id": "deer",
+   "text": "ελάφι",
+   "display": "eláfi",
+   "english": "deer"
+  },
+  {
+   "id": "fox",
+   "text": "αλεπού",
+   "display": "alepoú",
+   "english": "fox"
+  },
+  {
+   "id": "water",
+   "text": "νερό",
+   "display": "neró",
+   "english": "water"
+  },
+  {
+   "id": "tea",
+   "text": "τσάι",
+   "display": "tsái",
+   "english": "tea"
+  },
+  {
+   "id": "milk_tea",
+   "text": "τσάι με γάλα",
+   "display": "tsái me gála",
+   "english": "milk tea"
+  },
+  {
+   "id": "green_tea",
+   "text": "πράσινο τσάι",
+   "display": "prásino tsái",
+   "english": "green tea"
+  },
+  {
+   "id": "beer",
+   "text": "μπύρα",
+   "display": "bíra",
+   "english": "beer"
+  },
+  {
+   "id": "soda",
+   "text": "αναψυκτικό",
+   "display": "anapsyktikó",
+   "english": "soda"
+  },
+  {
+   "id": "cola",
+   "text": "κόλα",
+   "display": "kóla",
+   "english": "cola"
+  },
+  {
+   "id": "rice",
+   "text": "ρύζι",
+   "display": "rízi",
+   "english": "rice"
+  },
+  {
+   "id": "chocolate",
+   "text": "σοκολάτα",
+   "display": "sokoláta",
+   "english": "chocolate"
+  },
+  {
+   "id": "ice_cream",
+   "text": "παγωτό",
+   "display": "pagotó",
+   "english": "ice cream"
+  },
+  {
+   "id": "coffee",
+   "text": "καφές",
+   "display": "kafés",
+   "english": "coffee"
+  },
+  {
+   "id": "milk",
+   "text": "γάλα",
+   "display": "gála",
+   "english": "milk"
+  },
+  {
+   "id": "juice",
+   "text": "χυμός",
+   "display": "himós",
+   "english": "juice"
+  },
+  {
+   "id": "wine",
+   "text": "κρασί",
+   "display": "krasí",
+   "english": "red wine"
+  },
+  {
+   "id": "ice",
+   "text": "πάγος",
+   "display": "págos",
+   "english": "ice"
+  },
+  {
+   "id": "apple",
+   "text": "μήλο",
+   "display": "mílo",
+   "english": "apple"
+  },
+  {
+   "id": "banana",
+   "text": "μπανάνα",
+   "display": "banána",
+   "english": "banana"
+  },
+  {
+   "id": "orange",
+   "text": "πορτοκάλι",
+   "display": "portokáli",
+   "english": "orange"
+  },
+  {
+   "id": "strawberry",
+   "text": "φράουλα",
+   "display": "fráoula",
+   "english": "strawberry"
+  },
+  {
+   "id": "watermelon",
+   "text": "καρπούζι",
+   "display": "karpoúzi",
+   "english": "watermelon"
+  },
+  {
+   "id": "grape",
+   "text": "σταφύλι",
+   "display": "stafýli",
+   "english": "grape"
+  },
+  {
+   "id": "mango",
+   "text": "μάνγκο",
+   "display": "mángo",
+   "english": "mango"
+  },
+  {
+   "id": "pineapple",
+   "text": "ανανάς",
+   "display": "ananás",
+   "english": "pineapple"
+  },
+  {
+   "id": "coconut",
+   "text": "καρύδα",
+   "display": "karýda",
+   "english": "coconut"
+  },
+  {
+   "id": "lemon",
+   "text": "λεμόνι",
+   "display": "lemóni",
+   "english": "lemon"
+  },
+  {
+   "id": "egg",
+   "text": "αυγό",
+   "display": "avgó",
+   "english": "egg"
+  },
+  {
+   "id": "bread",
+   "text": "ψωμί",
+   "display": "psomí",
+   "english": "bread"
+  },
+  {
+   "id": "noodles",
+   "text": "μακαρόνια",
+   "display": "makarónia",
+   "english": "noodles"
+  },
+  {
+   "id": "soup",
+   "text": "σούπα",
+   "display": "soúpa",
+   "english": "soup"
+  },
+  {
+   "id": "dumplings",
+   "text": "ραβιόλια",
+   "display": "raviólia",
+   "english": "dumplings"
+  },
+  {
+   "id": "steak",
+   "text": "μπριζόλα",
+   "display": "brizóla",
+   "english": "steak"
+  },
+  {
+   "id": "pizza",
+   "text": "πίτσα",
+   "display": "pítsa",
+   "english": "pizza"
+  },
+  {
+   "id": "burger",
+   "text": "μπέργκερ",
+   "display": "bérger",
+   "english": "burger"
+  },
+  {
+   "id": "cake",
+   "text": "κέικ",
+   "display": "kéik",
+   "english": "cake"
+  },
+  {
+   "id": "tomato",
+   "text": "ντομάτα",
+   "display": "domáta",
+   "english": "tomato"
+  },
+  {
+   "id": "potato",
+   "text": "πατάτα",
+   "display": "patáta",
+   "english": "potato"
+  },
+  {
+   "id": "airplane",
+   "text": "αεροπλάνο",
+   "display": "aeropláno",
+   "english": "airplane"
+  },
+  {
+   "id": "car",
+   "text": "αυτοκίνητο",
+   "display": "aftokínito",
+   "english": "car"
+  },
+  {
+   "id": "motorcycle",
+   "text": "μοτοσικλέτα",
+   "display": "motosikléta",
+   "english": "motorcycle"
+  },
+  {
+   "id": "gasoline",
+   "text": "βενζίνη",
+   "display": "venzíni",
+   "english": "gasoline"
+  },
+  {
+   "id": "bicycle",
+   "text": "ποδήλατο",
+   "display": "podílato",
+   "english": "bicycle"
+  },
+  {
+   "id": "bus",
+   "text": "λεωφορείο",
+   "display": "leoforeío",
+   "english": "bus"
+  },
+  {
+   "id": "taxi",
+   "text": "ταξί",
+   "display": "taxí",
+   "english": "taxi"
+  },
+  {
+   "id": "train",
+   "text": "τρένο",
+   "display": "tréno",
+   "english": "train"
+  },
+  {
+   "id": "subway",
+   "text": "μετρό",
+   "display": "metró",
+   "english": "subway"
+  },
+  {
+   "id": "boat",
+   "text": "βάρκα",
+   "display": "várka",
+   "english": "boat"
+  },
+  {
+   "id": "rocket",
+   "text": "πύραυλος",
+   "display": "pýravlos",
+   "english": "rocket"
+  },
+  {
+   "id": "truck",
+   "text": "φορτηγό",
+   "display": "fortigó",
+   "english": "truck"
+  },
+  {
+   "id": "helicopter",
+   "text": "ελικόπτερο",
+   "display": "elikóptero",
+   "english": "helicopter"
+  },
+  {
+   "id": "ambulance",
+   "text": "ασθενοφόρο",
+   "display": "asthenofóro",
+   "english": "ambulance"
+  },
+  {
+   "id": "police_car",
+   "text": "περιπολικό",
+   "display": "peripolikó",
+   "english": "police car"
+  },
+  {
+   "id": "fire_truck",
+   "text": "πυροσβεστικό",
+   "display": "pyrosvestikó",
+   "english": "fire truck"
+  },
+  {
+   "id": "traffic_light",
+   "text": "φανάρι",
+   "display": "fanári",
+   "english": "traffic light"
+  },
+  {
+   "id": "bridge",
+   "text": "γέφυρα",
+   "display": "géfyra",
+   "english": "bridge"
+  },
+  {
+   "id": "road",
+   "text": "δρόμος",
+   "display": "drómos",
+   "english": "road"
+  },
+  {
+   "id": "airport",
+   "text": "αεροδρόμιο",
+   "display": "aerodrómio",
+   "english": "airport"
+  },
+  {
+   "id": "boy",
+   "text": "αγόρι",
+   "display": "agóri",
+   "english": "boy"
+  },
+  {
+   "id": "girl",
+   "text": "κορίτσι",
+   "display": "korítsi",
+   "english": "girl"
+  },
+  {
+   "id": "man",
+   "text": "άντρας",
+   "display": "ándras",
+   "english": "man"
+  },
+  {
+   "id": "woman",
+   "text": "γυναίκα",
+   "display": "gynaíka",
+   "english": "woman"
+  },
+  {
+   "id": "baby",
+   "text": "μωρό",
+   "display": "moró",
+   "english": "baby"
+  },
+  {
+   "id": "grandpa",
+   "text": "παππούς",
+   "display": "pappoús",
+   "english": "grandpa"
+  },
+  {
+   "id": "grandma",
+   "text": "γιαγιά",
+   "display": "giagiá",
+   "english": "grandma"
+  },
+  {
+   "id": "dad",
+   "text": "μπαμπάς",
+   "display": "babás",
+   "english": "dad"
+  },
+  {
+   "id": "mom",
+   "text": "μαμά",
+   "display": "mamá",
+   "english": "mom"
+  },
+  {
+   "id": "family",
+   "text": "οικογένεια",
+   "display": "oikogéneia",
+   "english": "family"
+  },
+  {
+   "id": "friends",
+   "text": "φίλοι",
+   "display": "fíloi",
+   "english": "friends"
+  },
+  {
+   "id": "doctor",
+   "text": "γιατρός",
+   "display": "giatrós",
+   "english": "doctor"
+  },
+  {
+   "id": "nurse",
+   "text": "νοσοκόμα",
+   "display": "nosokóma",
+   "english": "nurse"
+  },
+  {
+   "id": "teacher",
+   "text": "δάσκαλος",
+   "display": "dáskalos",
+   "english": "teacher"
+  },
+  {
+   "id": "police_officer",
+   "text": "αστυνομικός",
+   "display": "astynomikós",
+   "english": "police officer"
+  },
+  {
+   "id": "chef",
+   "text": "μάγειρας",
+   "display": "mágeiras",
+   "english": "chef"
+  },
+  {
+   "id": "student",
+   "text": "μαθητής",
+   "display": "mathitís",
+   "english": "student"
+  },
+  {
+   "id": "firefighter",
+   "text": "πυροσβέστης",
+   "display": "pyrosvéstis",
+   "english": "firefighter"
+  },
+  {
+   "id": "house",
+   "text": "σπίτι",
+   "display": "spíti",
+   "english": "house"
+  },
+  {
+   "id": "hotel",
+   "text": "ξενοδοχείο",
+   "display": "xenodoheío",
+   "english": "hotel"
+  },
+  {
+   "id": "restaurant",
+   "text": "εστιατόριο",
+   "display": "estiatório",
+   "english": "restaurant"
+  },
+  {
+   "id": "cafe",
+   "text": "καφετέρια",
+   "display": "kafetería",
+   "english": "cafe"
+  },
+  {
+   "id": "supermarket",
+   "text": "σούπερ μάρκετ",
+   "display": "soúper márket",
+   "english": "supermarket"
+  },
+  {
+   "id": "hospital",
+   "text": "νοσοκομείο",
+   "display": "nosokomeío",
+   "english": "hospital"
+  },
+  {
+   "id": "school",
+   "text": "σχολείο",
+   "display": "sholeío",
+   "english": "school"
+  },
+  {
+   "id": "bank",
+   "text": "τράπεζα",
+   "display": "trápeza",
+   "english": "bank"
+  },
+  {
+   "id": "park",
+   "text": "πάρκο",
+   "display": "párko",
+   "english": "park"
+  },
+  {
+   "id": "gym",
+   "text": "γυμναστήριο",
+   "display": "gymnastírio",
+   "english": "gym"
+  },
+  {
+   "id": "beach",
+   "text": "παραλία",
+   "display": "paralía",
+   "english": "beach"
+  },
+  {
+   "id": "ocean",
+   "text": "θάλασσα",
+   "display": "thálassa",
+   "english": "ocean"
+  },
+  {
+   "id": "island",
+   "text": "νησί",
+   "display": "nisí",
+   "english": "island"
+  },
+  {
+   "id": "mountain",
+   "text": "βουνό",
+   "display": "vounó",
+   "english": "mountain"
+  },
+  {
+   "id": "river",
+   "text": "ποτάμι",
+   "display": "potámi",
+   "english": "river"
+  },
+  {
+   "id": "lake",
+   "text": "λίμνη",
+   "display": "límni",
+   "english": "lake"
+  },
+  {
+   "id": "forest",
+   "text": "δάσος",
+   "display": "dásos",
+   "english": "forest"
+  },
+  {
+   "id": "tree",
+   "text": "δέντρο",
+   "display": "déndro",
+   "english": "tree"
+  },
+  {
+   "id": "flower",
+   "text": "λουλούδι",
+   "display": "louloúdi",
+   "english": "flower"
+  },
+  {
+   "id": "grass",
+   "text": "γρασίδι",
+   "display": "grasídi",
+   "english": "grass"
+  },
+  {
+   "id": "sun",
+   "text": "ήλιος",
+   "display": "ílios",
+   "english": "sun"
+  },
+  {
+   "id": "moon",
+   "text": "φεγγάρι",
+   "display": "fengári",
+   "english": "moon"
+  },
+  {
+   "id": "star",
+   "text": "αστέρι",
+   "display": "astéri",
+   "english": "star"
+  },
+  {
+   "id": "cloud",
+   "text": "σύννεφο",
+   "display": "sýnnefo",
+   "english": "cloud"
+  },
+  {
+   "id": "rain",
+   "text": "βροχή",
+   "display": "vrohí",
+   "english": "rain"
+  },
+  {
+   "id": "snow",
+   "text": "χιόνι",
+   "display": "hióni",
+   "english": "snow"
+  },
+  {
+   "id": "fire",
+   "text": "φωτιά",
+   "display": "fotiá",
+   "english": "fire"
+  },
+  {
+   "id": "rainbow",
+   "text": "ουράνιο τόξο",
+   "display": "ouránio tóxo",
+   "english": "rainbow"
+  },
+  {
+   "id": "phone",
+   "text": "τηλέφωνο",
+   "display": "tiléfono",
+   "english": "phone"
+  },
+  {
+   "id": "laptop",
+   "text": "λάπτοπ",
+   "display": "láptop",
+   "english": "laptop"
+  },
+  {
+   "id": "camera",
+   "text": "κάμερα",
+   "display": "kámera",
+   "english": "camera"
+  },
+  {
+   "id": "tv",
+   "text": "τηλεόραση",
+   "display": "tileórasi",
+   "english": "TV"
+  },
+  {
+   "id": "headphones",
+   "text": "ακουστικά",
+   "display": "akoustiká",
+   "english": "headphones"
+  },
+  {
+   "id": "book",
+   "text": "βιβλίο",
+   "display": "vivlío",
+   "english": "book"
+  },
+  {
+   "id": "pen",
+   "text": "στυλό",
+   "display": "styló",
+   "english": "pen"
+  },
+  {
+   "id": "backpack",
+   "text": "σακίδιο",
+   "display": "sakídio",
+   "english": "backpack"
+  },
+  {
+   "id": "wallet",
+   "text": "πορτοφόλι",
+   "display": "portofóli",
+   "english": "wallet"
+  },
+  {
+   "id": "money",
+   "text": "λεφτά",
+   "display": "leftá",
+   "english": "money"
+  },
+  {
+   "id": "passport",
+   "text": "διαβατήριο",
+   "display": "diavatírio",
+   "english": "passport"
+  },
+  {
+   "id": "key",
+   "text": "κλειδί",
+   "display": "kleidí",
+   "english": "key"
+  },
+  {
+   "id": "watch",
+   "text": "ρολόι",
+   "display": "rolói",
+   "english": "watch"
+  },
+  {
+   "id": "glasses",
+   "text": "γυαλιά",
+   "display": "gyaliá",
+   "english": "glasses"
+  },
+  {
+   "id": "sunglasses",
+   "text": "γυαλιά ηλίου",
+   "display": "gyaliá ilíou",
+   "english": "sunglasses"
+  },
+  {
+   "id": "cup",
+   "text": "κούπα",
+   "display": "koúpa",
+   "english": "cup"
+  },
+  {
+   "id": "bottle",
+   "text": "μπουκάλι",
+   "display": "boukáli",
+   "english": "bottle"
+  },
+  {
+   "id": "bowl",
+   "text": "μπολ",
+   "display": "bol",
+   "english": "bowl"
+  },
+  {
+   "id": "plate",
+   "text": "πιάτο",
+   "display": "piáto",
+   "english": "plate"
+  },
+  {
+   "id": "spoon",
+   "text": "κουτάλι",
+   "display": "koutáli",
+   "english": "spoon"
+  },
+  {
+   "id": "fork",
+   "text": "πιρούνι",
+   "display": "piroúni",
+   "english": "fork"
+  },
+  {
+   "id": "knife",
+   "text": "μαχαίρι",
+   "display": "mahaíri",
+   "english": "knife"
+  },
+  {
+   "id": "chopsticks",
+   "text": "ξυλάκια",
+   "display": "xylákia",
+   "english": "chopsticks"
+  },
+  {
+   "id": "table",
+   "text": "τραπέζι",
+   "display": "trapézi",
+   "english": "table"
+  },
+  {
+   "id": "chair",
+   "text": "καρέκλα",
+   "display": "karékla",
+   "english": "chair"
+  },
+  {
+   "id": "bed",
+   "text": "κρεβάτι",
+   "display": "kreváti",
+   "english": "bed"
+  },
+  {
+   "id": "door",
+   "text": "πόρτα",
+   "display": "pórta",
+   "english": "door"
+  },
+  {
+   "id": "window",
+   "text": "παράθυρο",
+   "display": "paráthyro",
+   "english": "window"
+  },
+  {
+   "id": "lamp",
+   "text": "λάμπα",
+   "display": "lámba",
+   "english": "lamp"
+  },
+  {
+   "id": "umbrella",
+   "text": "ομπρέλα",
+   "display": "obréla",
+   "english": "umbrella"
+  },
+  {
+   "id": "shirt",
+   "text": "πουκάμισο",
+   "display": "poukámiso",
+   "english": "shirt"
+  },
+  {
+   "id": "tshirt",
+   "text": "μπλουζάκι",
+   "display": "blouzáki",
+   "english": "t-shirt"
+  },
+  {
+   "id": "pants",
+   "text": "παντελόνι",
+   "display": "pantelóni",
+   "english": "pants"
+  },
+  {
+   "id": "shorts",
+   "text": "σορτς",
+   "display": "sórts",
+   "english": "shorts"
+  },
+  {
+   "id": "dress",
+   "text": "φόρεμα",
+   "display": "fórema",
+   "english": "dress"
+  },
+  {
+   "id": "jacket",
+   "text": "μπουφάν",
+   "display": "boufán",
+   "english": "jacket"
+  },
+  {
+   "id": "hat",
+   "text": "καπέλο",
+   "display": "kapélo",
+   "english": "hat"
+  },
+  {
+   "id": "shoes",
+   "text": "παπούτσια",
+   "display": "papoútsia",
+   "english": "shoes"
+  },
+  {
+   "id": "socks",
+   "text": "κάλτσες",
+   "display": "káltses",
+   "english": "socks"
+  },
+  {
+   "id": "towel",
+   "text": "πετσέτα",
+   "display": "petséta",
+   "english": "towel"
+  },
+  {
+   "id": "toothbrush",
+   "text": "οδοντόβουρτσα",
+   "display": "odontóvourtsa",
+   "english": "toothbrush"
+  },
+  {
+   "id": "soap",
+   "text": "σαπούνι",
+   "display": "sapoúni",
+   "english": "soap"
+  },
+  {
+   "id": "mirror",
+   "text": "καθρέφτης",
+   "display": "kathréftis",
+   "english": "mirror"
+  },
+  {
+   "id": "clock",
+   "text": "ρολόι τοίχου",
+   "display": "rolói toíhou",
+   "english": "clock"
+  },
+  {
+   "id": "pillow",
+   "text": "μαξιλάρι",
+   "display": "maxilári",
+   "english": "pillow"
+  },
+  {
+   "id": "scissors",
+   "text": "ψαλίδι",
+   "display": "psalídi",
+   "english": "scissors"
+  },
+  {
+   "id": "suitcase",
+   "text": "βαλίτσα",
+   "display": "valítsa",
+   "english": "suitcase"
+  },
+  {
+   "id": "guitar",
+   "text": "κιθάρα",
+   "display": "kithára",
+   "english": "guitar"
+  },
+  {
+   "id": "robot",
+   "text": "ρομπότ",
+   "display": "rompót",
+   "english": "robot"
+  },
+  {
+   "id": "microchip",
+   "text": "μικροτσίπ",
+   "display": "mikrotsíp",
+   "english": "microchip"
+  },
+  {
+   "id": "server",
+   "text": "σέρβερ",
+   "display": "sérver",
+   "english": "server"
+  },
+  {
+   "id": "keyboard",
+   "text": "πληκτρολόγιο",
+   "display": "plikrológio",
+   "english": "keyboard"
+  },
+  {
+   "id": "computer_mouse",
+   "text": "ποντίκι υπολογιστή",
+   "display": "pontíki PC",
+   "english": "computer mouse"
+  },
+  {
+   "id": "monitor",
+   "text": "οθόνη",
+   "display": "othóni",
+   "english": "monitor"
+  },
+  {
+   "id": "drone",
+   "text": "ντρόουν",
+   "display": "ntróun",
+   "english": "drone"
+  },
+  {
+   "id": "vr_headset",
+   "text": "γυαλιά εικονικής πραγματικότητας",
+   "display": "gyaliá VR",
+   "english": "VR headset"
+  },
+  {
+   "id": "code",
+   "text": "κώδικας",
+   "display": "kódikas",
+   "english": "code"
+  },
+  {
+   "id": "circuit_board",
+   "text": "πλακέτα",
+   "display": "plakéta",
+   "english": "circuit board"
+  },
+  {
+   "id": "battery",
+   "text": "μπαταρία",
+   "display": "mpataría",
+   "english": "battery"
+  },
+  {
+   "id": "charger",
+   "text": "φορτιστής",
+   "display": "fortistís",
+   "english": "charger"
+  },
+  {
+   "id": "solar_panel",
+   "text": "ηλιακό πάνελ",
+   "display": "iliakó pánel",
+   "english": "solar panel"
+  },
+  {
+   "id": "satellite",
+   "text": "δορυφόρος",
+   "display": "doryfóros",
+   "english": "satellite"
+  },
+  {
+   "id": "speaker",
+   "text": "ηχείο",
+   "display": "icheío",
+   "english": "speaker"
+  },
+  {
+   "id": "printer",
+   "text": "εκτυπωτής",
+   "display": "ektypotís",
+   "english": "printer"
+  },
+  {
+   "id": "tablet",
+   "text": "τάμπλετ",
+   "display": "támplet",
+   "english": "tablet"
+  },
+  {
+   "id": "usb_drive",
+   "text": "φλασάκι",
+   "display": "flasáki",
+   "english": "USB drive"
+  },
+  {
+   "id": "stock_chart",
+   "text": "γράφημα μετοχών",
+   "display": "gráfima metochón",
+   "english": "stock chart"
+  },
+  {
+   "id": "gold",
+   "text": "χρυσός",
+   "display": "chrysós",
+   "english": "gold"
+  },
+  {
+   "id": "coin",
+   "text": "κέρμα",
+   "display": "kérma",
+   "english": "coin"
+  },
+  {
+   "id": "credit_card",
+   "text": "πιστωτική κάρτα",
+   "display": "pistotikí kárta",
+   "english": "credit card"
+  },
+  {
+   "id": "atm",
+   "text": "ΑΤΜ",
+   "display": "A-T-M",
+   "english": "ATM"
+  },
+  {
+   "id": "safe",
+   "text": "χρηματοκιβώτιο",
+   "display": "chrymatokivótio",
+   "english": "safe"
+  },
+  {
+   "id": "calculator",
+   "text": "κομπιουτεράκι",
+   "display": "kompiouteráki",
+   "english": "calculator"
+  },
+  {
+   "id": "receipt",
+   "text": "απόδειξη",
+   "display": "apódeixi",
+   "english": "receipt"
+  },
+  {
+   "id": "contract",
+   "text": "συμβόλαιο",
+   "display": "symvólaio",
+   "english": "contract"
+  },
+  {
+   "id": "piggy_bank",
+   "text": "κουμπαράς",
+   "display": "koumparás",
+   "english": "piggy bank"
+  },
+  {
+   "id": "diamond",
+   "text": "διαμάντι",
+   "display": "diamánti",
+   "english": "diamond"
+  },
+  {
+   "id": "silver",
+   "text": "ασήμι",
+   "display": "asími",
+   "english": "silver"
+  },
+  {
+   "id": "bitcoin",
+   "text": "μπιτκόιν",
+   "display": "mpitkóin",
+   "english": "bitcoin"
+  },
+  {
+   "id": "briefcase",
+   "text": "χαρτοφύλακας",
+   "display": "chartofýlakas",
+   "english": "briefcase"
+  },
+  {
+   "id": "stock_exchange",
+   "text": "χρηματιστήριο",
+   "display": "chrymatistírio",
+   "english": "stock exchange"
+  },
+  {
+   "id": "cash_register",
+   "text": "ταμειακή μηχανή",
+   "display": "tameiakí",
+   "english": "cash register"
+  },
+  {
+   "id": "real_estate",
+   "text": "ακίνητο",
+   "display": "akínito",
+   "english": "real estate"
+  },
+  {
+   "id": "checkbook",
+   "text": "επιταγή",
+   "display": "epitagí",
+   "english": "checkbook"
+  },
+  {
+   "id": "heart",
+   "text": "καρδιά",
+   "display": "kardiá",
+   "english": "heart"
+  },
+  {
+   "id": "rose",
+   "text": "τριαντάφυλλο",
+   "display": "triantáfyllo",
+   "english": "rose"
+  },
+  {
+   "id": "bouquet",
+   "text": "μπουκέτο",
+   "display": "mpoukéto",
+   "english": "bouquet"
+  },
+  {
+   "id": "ring",
+   "text": "δαχτυλίδι",
+   "display": "dachtylídi",
+   "english": "ring"
+  },
+  {
+   "id": "kiss",
+   "text": "φιλί",
+   "display": "filí",
+   "english": "kiss"
+  },
+  {
+   "id": "hug",
+   "text": "αγκαλιά",
+   "display": "agkaliá",
+   "english": "hug"
+  },
+  {
+   "id": "wedding",
+   "text": "γάμος",
+   "display": "gámos",
+   "english": "wedding"
+  },
+  {
+   "id": "candle",
+   "text": "κερί",
+   "display": "kerí",
+   "english": "candle"
+  },
+  {
+   "id": "love_letter",
+   "text": "ερωτικό γράμμα",
+   "display": "erotikó grámma",
+   "english": "love letter"
+  },
+  {
+   "id": "gift",
+   "text": "δώρο",
+   "display": "dóro",
+   "english": "gift"
+  },
+  {
+   "id": "champagne",
+   "text": "σαμπάνια",
+   "display": "sampánia",
+   "english": "champagne"
+  },
+  {
+   "id": "couple",
+   "text": "ζευγάρι",
+   "display": "zevgári",
+   "english": "couple"
+  },
+  {
+   "id": "sunset",
+   "text": "ηλιοβασίλεμα",
+   "display": "iliovasílema",
+   "english": "sunset"
+  },
+  {
+   "id": "perfume",
+   "text": "άρωμα",
+   "display": "ároma",
+   "english": "perfume"
+  },
+  {
+   "id": "teddy_bear",
+   "text": "αρκουδάκι",
+   "display": "arkoudáki",
+   "english": "teddy bear"
+  },
+  {
+   "id": "necklace",
+   "text": "κολιέ",
+   "display": "kolié",
+   "english": "necklace"
+  },
+  {
+   "id": "fireworks",
+   "text": "πυροτεχνήματα",
+   "display": "pyrotechnímata",
+   "english": "fireworks"
+  },
+  {
+   "id": "picnic",
+   "text": "πικ-νικ",
+   "display": "pik-ník",
+   "english": "picnic"
+  }
+ ]
+}
